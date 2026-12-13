@@ -4,7 +4,7 @@ Settled as of 13 Dec 2026.
 
 ## Where Derek stands
 - Full time at Meridyan as of 13 Dec 2026.
-- Manages Joe Jenneman and Carlyle Griffin. The Steel Woods is exiting (Woods Mgmt · Ops). TRIPPP is handed off to Nick Boney (handover thread in Ops; otherwise reference only).
+- Manages Joe Jenneman and Carlyle Griffin. The Steel Woods is exiting (its own project: Mgmt · The Steel Woods). Personal matters have their own project (Personal). TRIPPP is handed off to Nick Boney (handover thread in Ops; otherwise reference only).
 
 ## The two goals
 1. Close Meridyan's angel round (size to be confirmed with David Borlo; see meridyan-angel/drafts/).
@@ -40,4 +40,5 @@ Note: the governance docs still list all four acts; the roster above supersedes 
 - Venue deal memos list the day-of-show tier with 0 allotment. Assume a sell-out at the advance price and don't flag the empty tier.
 
 ## Change log
+- v2, 13 Dec 2026: roster line updated for the new Steel Woods and Personal projects.
 - v1, 13 Dec 2026: created from the Chief of Staff handoff.

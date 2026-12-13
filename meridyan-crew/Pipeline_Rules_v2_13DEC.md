@@ -6,9 +6,8 @@ Settled as of 13 Dec 2026.
 - 75 touring crew onboarded onto Meridyan payroll and the group health plan by February 2027.
 
 ## Health quote
-- This project owns the UnitedHealthcare quote. Plan design, carrier choice and ERISA review live in meridyan-company/.
-- UHC needs 75 real people to quote. The plan can't drop below 51 members (large-group threshold).
-- Warp handles payroll, insurance, benefits and onboarding support. Warp's target for offering health insurance: 1 Feb 2027, with plans picked from survey feedback over about two weeks.
+- This project owns getting the 75 real names the UnitedHealthcare quote needs. The quote itself, plan design and carrier live in meridyan-health/.
+- The plan can't drop below 51 members (large-group threshold).
 - Intake is the meridyan.io waitlist survey.
 
 ## How the pipeline runs (7 Dec 2026 strategy session)
@@ -38,4 +37,5 @@ Settled as of 13 Dec 2026.
 | Others named | Larry Fleet's day-to-day, Junior's camp, Travis Tritt (via Josh), Steven Vanett, Zach Topps, Tate (Atlanta), Brian, Noah, Logan, Chris King | — |
 
 ## Change log
+- v2, 13 Dec 2026: UHC quote and Warp details moved to meridyan-health/.
 - v1, 13 Dec 2026: created from both Crew Pipeline handoffs and the Phase 2 decisions.
