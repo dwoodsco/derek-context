@@ -7,10 +7,10 @@ Settled as of 13 Dec 2026.
 - Manages Joe Jenneman and Carlyle Griffin. The Steel Woods is exiting (its own project: Mgmt · The Steel Woods). Personal matters have their own project (Personal). TRIPPP is handed off to Nick Boney (handover thread in Ops; otherwise reference only).
 
 ## The two goals
-1. Close Meridyan's angel round (size to be confirmed with David Borlo; see meridyan-angel/drafts/).
+1. Close Meridyan's $400K angel round ($150K raised, $250K remaining as of 13 Dec 2026; see meridyan-angel/).
 2. 75 touring crew onboarded onto Meridyan payroll and the group health plan by February 2027.
 
-Live numbers are kept in `G:\My Drive\Derek HQ\Operations\Goals.md`, which Derek updates.
+Live numbers are kept in `G:\My Drive\Derek HQ\Operations\Goals.md` (created 13 Dec 2026), which Derek updates.
 
 ## Priority
 - 7 Dec 2026: Meridyan customer development is the only priority for the next 60 days. Briefs weight Meridyan accordingly.
@@ -40,5 +40,6 @@ Note: the governance docs still list all four acts; the roster above supersedes 
 - Venue deal memos list the day-of-show tier with 0 allotment. Assume a sell-out at the advance price and don't flag the empty tier.
 
 ## Change log
+- v3, 13 Dec 2026: goal 1 round size settled by Derek ($400K).
 - v2, 13 Dec 2026: roster line updated for the new Steel Woods and Personal projects.
 - v1, 13 Dec 2026: created from the Chief of Staff handoff.

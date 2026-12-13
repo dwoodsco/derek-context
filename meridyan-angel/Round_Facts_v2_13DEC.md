@@ -1,8 +1,9 @@
 # Meridyan angel round: settled facts
 
-Settled as of 13 Dec 2026. Round size and amount committed are NOT settled; see drafts/.
+Settled as of 13 Dec 2026.
 
 ## Terms
+- Round size: $400K total. $150K raised, $250K remaining (Derek, 13 Dec 2026).
 - Instrument: SAFE at a $10M post-money cap.
 - David Borlo leads the raise.
 - Investor sheet sent to Evan: v7, dated 12 SEP 2026.
@@ -26,4 +27,5 @@ Settled as of 13 Dec 2026. Round size and amount committed are NOT settled; see 
 - Pitch deck, one-sheet: to be copied into `Derek HQ\Meridyan\` (Phase 3 decision 13).
 
 ## Change log
+- v2, 13 Dec 2026: round size settled by Derek ($400K; $150K raised, $250K remaining). Moved out of drafts/.
 - v1, 13 Dec 2026: created from both Angel Round handoffs.
