@@ -10,6 +10,7 @@ Not settled. Do not quote as fact.
 - 20 Nov 2026: "about to close the 2nd angel investor."
 - 7 Dec 2026: next phase needs ~$250K; $500K "opens doors."
 - 13 Dec 2026 goal as Derek stated it: "we need 250."
+- **Conflict (added 13 Dec at Derek's request):** David's 1 Dec 2026 email says $250K; Derek's 4 Dec 2026 email to Devin says $400K with $150K closed.
 - **To settle:** one number for round size, committed, and remaining, confirmed with David.
 
 ## Prospects in motion
@@ -20,5 +21,10 @@ Not settled. Do not quote as fact.
 - Chris Harrington: agreed to a call with Derek and David (29 Oct); outcome unknown.
 - Dad's review: not yet set up through Devin.
 
+## Owned by other projects (not tracked here)
+- Juan / Kanan / David dinner: Meridyan · Crew Pipeline.
+- Sending Christina Luconi the deck and strategy doc: Meridyan · Company.
+
 ## Change log
+- v2, 13 Dec 2026: added the 1 Dec ($250K) vs. 4 Dec ($400K, $150K closed) conflict; noted the Juan dinner and Christina Luconi items belong to other projects.
 - v1, 13 Dec 2026: created.
