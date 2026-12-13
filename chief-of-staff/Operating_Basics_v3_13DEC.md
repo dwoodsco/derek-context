@@ -7,7 +7,7 @@ Settled as of 13 Dec 2026.
 - Manages Joe Jenneman and Carlyle Griffin. The Steel Woods is exiting (its own project: Mgmt · The Steel Woods). Personal matters have their own project (Personal). TRIPPP is handed off to Nick Boney (handover thread in Ops; otherwise reference only).
 
 ## The two goals
-1. Close Meridyan's $400K angel round ($150K raised, $250K remaining as of 13 Dec 2026; see meridyan-angel/).
+1. Close Meridyan's $400K angel round ($150K received, $250K to raise as of 13 Dec 2026; see meridyan-angel/).
 2. 75 touring crew onboarded onto Meridyan payroll and the group health plan by February 2027.
 
 Live numbers are kept in `G:\My Drive\Derek HQ\Operations\Goals.md` (created 13 Dec 2026), which Derek updates.

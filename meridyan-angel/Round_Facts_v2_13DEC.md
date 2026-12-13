@@ -3,7 +3,7 @@
 Settled as of 13 Dec 2026.
 
 ## Terms
-- Round size: $400K total. $150K raised, $250K remaining (Derek, 13 Dec 2026).
+- Round size: $400K total. $150K received, $250K to raise (Derek, 13 Dec 2026).
 - Instrument: SAFE at a $10M post-money cap.
 - David Borlo leads the raise.
 - Investor sheet sent to Evan: v7, dated 12 SEP 2026.

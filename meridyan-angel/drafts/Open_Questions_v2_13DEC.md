@@ -3,7 +3,7 @@
 Not settled. Do not quote as fact.
 
 ## Round size and amount committed
-- Settled 13 Dec 2026 by Derek; see ../Round_Facts_v2_13DEC.md. Still open: whether the 2nd angel ("about to close," 20 Nov) is inside the $150K, and how much of the $150K is signed SAFEs.
+- Settled 13 Dec 2026 by Derek; see ../Round_Facts_v2_13DEC.md. Still open: whether the 2nd angel ("about to close," 20 Nov) is inside the $150K received.
 
 ## Prospects in motion
 - Rahul: didn't blink at $250K (18 Nov lunch). Can't commit before year end; raising it with a high-net-worth contact (meeting 8 Dec); lawyer reviewing the SAFE. Owes him the business-plan text Ken asked for.
