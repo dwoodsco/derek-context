@@ -12,7 +12,7 @@ Anything in a `drafts/` folder is not settled.
 | `shared/People_Directory_v3_13DEC.md` | Who's who, and which project owns each relationship |
 | `chief-of-staff/Operating_Basics_v3_13DEC.md` | Roster, the two goals, daily brief format, source hierarchy, governance doc IDs |
 | `meridyan-angel/Round_Facts_v2_13DEC.md` | Angel round terms, how Derek pitches, settled investor facts |
-| `meridyan-angel/drafts/Open_Questions_v2_13DEC.md` | DRAFT: round size conflict, prospects in motion |
+| `meridyan-angel/drafts/Open_Questions_v2_13DEC.md` | DRAFT: open angel questions, prospects in motion |
 | `meridyan-crew/Pipeline_Rules_v2_13DEC.md` | 75-crew goal, pipeline rules, camps |
 | `meridyan-crew/drafts/Open_Items_v1_13DEC.md` | DRAFT: count, pricing, action list |
 | `meridyan-company/Company_Facts_v2_13DEC.md` | Founders, entities, timeline, reviewers, crew economics, comparables |
