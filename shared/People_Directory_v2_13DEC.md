@@ -13,7 +13,7 @@ Name, organization or role, and the project that owns the relationship. Settled 
 | Christina Luconi | Former CPO, Rapid7; outside reviewer of Meridyan | Meridyan · Company |
 | Rahul | Prospective Meridyan angel; separately, Carlyle funding talks | Meridyan · Angel Round (Carlyle cross-ref) |
 | Evan Weiss | Friend of 20 years; angel prospect | Meridyan · Angel Round |
-| David Macias | Thirty Tigers; angel prospect and first contact on the Steel Woods stake sale | Angel Round and Woods Mgmt · Ops (kept separate) |
+| David Macias | Thirty Tigers; angel prospect and first contact on the Steel Woods stake sale | Angel Round and Mgmt · The Steel Woods (kept separate) |
 | Sunil Dhaliwal | GP, Amplify Partners | Meridyan · Angel Round |
 | Devin Stanley | Derek's brother; works for Joe Mullins (The Mullins Group); routes the review for Derek's dad | Meridyan · Angel Round |
 | Juan | Red Clay Strays crew lead | Meridyan · Crew Pipeline |
@@ -38,9 +38,11 @@ Name, organization or role, and the project that owns the relationship. Settled 
 | Talia Caravello | Woods Co. part-time marketing/social | Woods Mgmt · Ops |
 | Nick Boney | Taking over TRIPPP through Arthur at True Grit | Woods Mgmt · Ops (TRIPPP handover) |
 | Lee Reeves | Day-to-day manager candidate (C-01) | Woods Mgmt · Ops |
-| Emmett, John Moffat | Happy Belly Vending | Woods Mgmt · Ops |
-| Augusta Crowe | Thirty Tigers (Steel Woods overstock) | Woods Mgmt · Ops |
-| Wes Bayliss | Former Steel Woods singer; 33% holder | Woods Mgmt · Ops |
+| Emmett, John Moffat | Happy Belly Vending | Mgmt · The Steel Woods |
+| Augusta Crowe | Thirty Tigers (Steel Woods overstock) | Mgmt · The Steel Woods |
+| Wes Bayliss | Former Steel Woods singer; 33% holder | Mgmt · The Steel Woods (his solo BMG/live deals: Woods Mgmt · Ops) |
+| Gina Trejo | Merch warehouse receiving | Mgmt · The Steel Woods |
 
 ## Change log
+- v2, 13 Dec 2026: Steel Woods relationships moved to the new Mgmt · The Steel Woods project.
 - v1, 13 Dec 2026: created from the Phase 1 handoffs.
