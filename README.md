@@ -29,8 +29,8 @@ Anything in a `drafts/` folder is not settled.
 | `meridyan-product/drafts/Open_Items_v1_13DEC.md` | DRAFT: waitlist page, uploads, healthcare tab, rename, Quantizr |
 | `woods-platform/Platform_Facts_v1_13DEC.md` | Woods governance, SI decisions, build state, show page direction |
 | `woods-platform/drafts/Open_Items_v1_13DEC.md` | DRAFT: DOC-1, merch tier, rename, data work |
-| `joe-jenneman/Joe_Facts_v1_13DEC.md` | Joe's business, distribution, releases, shows, press list |
-| `joe-jenneman/drafts/Open_Items_v1_13DEC.md` | DRAFT: Joe open items |
+| `joe-jenneman/Joe_Facts_v2_14DEC.md` | Joe's business, distribution, releases, shows, press list |
+| `joe-jenneman/drafts/Open_Items_v2_14DEC.md` | DRAFT: Joe open items |
 | `carlyle-griffin/Carlyle_Facts_v1_13DEC.md` | Carlyle's team, how she operates, labels, shows, funding |
 | `carlyle-griffin/drafts/Open_Items_v1_13DEC.md` | DRAFT: Carlyle open items |
 | `steel-woods/Steel_Woods_Facts_v1_13DEC.md` | Ownership, Thirty Tigers, exit plan, webstore and merch, Straw 10-year |
