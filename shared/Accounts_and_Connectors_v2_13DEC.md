@@ -15,6 +15,7 @@ Settled as of 13 Dec 2026.
 Mail client: Superhuman. Computer: Windows PC.
 
 ## Shared folder
+- derek@woodsmusic.com is Derek's source for everything, Meridyan included. Meridyan mail still goes out from derek@meridyan.io.
 - Local path: `G:\My Drive\Derek HQ` (Google Drive for desktop, derek@woodsmusic.com).
 - Drive folder ID: `1Yu7rrQWykokXJnk--a3TzjC3Mao0xBqW`.
 
@@ -25,8 +26,9 @@ Mail client: Superhuman. Computer: Windows PC.
 - Drive sync takes native Google Docs only; read .docx, .xlsx and .csv by file ID.
 
 ## GitHub
-- `dwoodsco/derek-context`: this repo. Private to Derek only.
+- `dwoodsco/derek-context`: this repo. Private to Derek only. Derek's Meridyan material lives here, not in Meridyan's systems; Meridyan can pull what it needs later.
 - `dwoodsco/woods-co-platform`: Woods code. Meridyan has access by design.
 
 ## Change log
+- v2, 13 Dec 2026: woodsmusic.com Drive is the single source; Meridyan material stays in derek-context.
 - v1, 13 Dec 2026: created from the Chief of Staff and Ops handoffs.

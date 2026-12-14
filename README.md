@@ -7,12 +7,12 @@ Anything in a `drafts/` folder is not settled.
 | File | Governs |
 |---|---|
 | `CLAUDE.md` | How every Claude session reads and changes this repo |
-| `shared/Accounts_and_Connectors_v1_13DEC.md` | Email accounts, shared folder path, connectors, GitHub repos |
+| `shared/Accounts_and_Connectors_v2_13DEC.md` | Email accounts, shared folder path, connectors, GitHub repos |
 | `shared/Working_Style_v1_13DEC.md` | How Claude works with Derek; Derek's email voice; name spellings |
 | `shared/People_Directory_v3_13DEC.md` | Who's who, and which project owns each relationship |
-| `chief-of-staff/Operating_Basics_v2_13DEC.md` | Roster, the two goals, daily brief format, source hierarchy, governance doc IDs |
-| `meridyan-angel/Round_Facts_v1_13DEC.md` | Angel round terms, how Derek pitches, settled investor facts |
-| `meridyan-angel/drafts/Open_Questions_v1_13DEC.md` | DRAFT: round size conflict, prospects in motion |
+| `chief-of-staff/Operating_Basics_v3_13DEC.md` | Roster, the two goals, daily brief format, source hierarchy, governance doc IDs |
+| `meridyan-angel/Round_Facts_v2_13DEC.md` | Round size, terms, how Derek pitches, settled investor facts |
+| `meridyan-angel/drafts/Open_Questions_v3_13DEC.md` | DRAFT: prospects in motion |
 | `meridyan-crew/Pipeline_Rules_v2_13DEC.md` | 75-crew goal, pipeline rules, camps |
 | `meridyan-crew/drafts/Open_Items_v1_13DEC.md` | DRAFT: count, pricing, action list |
 | `meridyan-company/Company_Facts_v2_13DEC.md` | Founders, entities, timeline, reviewers, crew economics, comparables |
@@ -42,6 +42,7 @@ Anything in a `drafts/` folder is not settled.
 | `personal/Personal_Basics_v1_13DEC.md` | What the Personal project covers; Mineral Wells timing |
 
 ## Change log
+- v4, 13 Dec 2026: angel round size settled; file versions updated.
 - v3, 13 Dec 2026: added meridyan-health, meridyan-taxprep, meridyan-partners, meridyan-founder-terms, meridyan-product, woods-staff.
 - v2, 13 Dec 2026: added steel-woods/ and personal/; Steel Woods moved out of woods-ops/.
 - v1, 13 Dec 2026: created and seeded from the Phase 1 handoffs.
