@@ -1,6 +1,6 @@
 # Joe Jenneman: settled facts
 
-Settled as of 13 Dec 2026.
+Settled as of 14 Dec 2026.
 
 ## Business
 - Entity: Wooden Blinds LLC. Business info goes in Joe's folder; a Mercury business account is planned.
@@ -18,7 +18,7 @@ Settled as of 13 Dec 2026.
 
 ## Shows
 - Nashville Cannery, 28 Jan 2027: Azuri opens, Joe plays the middle slot, a closer to be locked.
-- St. Louis (Washington Ave): $1,000 guarantee, even split above it; openers paid as if the split applied.
+- St. Louis (Washington Ave): cancelled; the show did not happen (Derek, 14 Dec 2026).
 - Southeast for Feb/March: pitching Chattanooga, Huntsville, Knoxville with Joe's 4-song live-set video.
 - Wary of putting Joe in front of Kanan Vitolo (WME) too early.
 
@@ -26,4 +26,5 @@ Settled as of 13 Dec 2026.
 Consequence (submissions@consequence.net), Pitchfork (news@pitchfork.com), Billboard (press@pmc.com), The Fader (pr@thefader.com).
 
 ## Change log
+- v2, 14 Dec 2026: St. Louis show marked cancelled (Derek). Removed its deal terms.
 - v1, 13 Dec 2026: created from both Joe Jenneman handoffs.
