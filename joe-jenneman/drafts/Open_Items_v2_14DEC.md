@@ -11,7 +11,7 @@ Not settled. Do not quote as fact.
 - Invoice Joe for fronted Meta spend.
 - Send Joe Willie Jones' Loeb profile for Azuri, if not done.
 - John, via Jessica Blankenship (KY Music Hall of Fame, 20 Nov): did she reach him? Record his full name and the ask.
-- St. Louis show date: not recorded.
 
 ## Change log
+- v2, 14 Dec 2026: removed the St. Louis show date item; the show was cancelled.
 - v1, 13 Dec 2026: created.
