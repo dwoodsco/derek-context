@@ -31,7 +31,7 @@ Anything in a `drafts/` folder is not settled.
 | `woods-platform/drafts/Open_Items_v1_13DEC.md` | DRAFT: DOC-1, merch tier, rename, data work |
 | `joe-jenneman/Joe_Facts_v2_14DEC.md` | Joe's business, distribution, releases, shows, press list |
 | `joe-jenneman/drafts/Open_Items_v3_14DEC.md` | DRAFT: Joe open items |
-| `carlyle-griffin/Carlyle_Facts_v1_13DEC.md` | Carlyle's team, how she operates, labels, shows, funding |
+| `carlyle-griffin/Carlyle_Facts_v2_15DEC.md` | Carlyle's team, how she operates, labels, shows, funding |
 | `carlyle-griffin/drafts/Open_Items_v1_13DEC.md` | DRAFT: Carlyle open items |
 | `steel-woods/Steel_Woods_Facts_v2_15DEC.md` | Ownership, Thirty Tigers, exit plan, webstore and merch, Straw 10-year |
 | `steel-woods/drafts/Open_Items_v1_13DEC.md` | DRAFT: Shopify money, valuation, Wes buyout, HBV after Jan 1 |
