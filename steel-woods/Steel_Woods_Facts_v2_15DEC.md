@@ -1,9 +1,10 @@
 # The Steel Woods: settled facts
 
-Settled as of 13 Dec 2026. Moved here from woods-ops/ when The Steel Woods got its own project.
+Settled as of 15 Dec 2026. Moved here from woods-ops/ when The Steel Woods got its own project.
 
 ## Ownership and partners
 - Derek owns 33% (masters only, no publishing); Wes holds 33%.
+- The remaining 34% is held by the family of Jason Rowdy Cope, the band's original founder, who died in 2021 (Derek, 15 Dec 2026).
 - WOODS MUSIC LLC is The Steel Woods' entity; registered with Shopify.
 - Thirty Tigers has been the partner since 2015 (overstock: Augusta Crowe). Steel Woods and Wes Bayliss are separate at Thirty Tigers and aren't cross-collateralized; the unrecouped advance isn't Derek's personal liability.
 - Catalog valuation rule Derek uses: 3 years of earnings × 5.
@@ -24,4 +25,5 @@ Settled as of 13 Dec 2026. Moved here from woods-ops/ when The Steel Woods got i
 - Talia runs Woods' own Meta ads for it (lookalike from ~19k fans), separate from Thirty Tigers' ads.
 
 ## Change log
+- v2, 15 Dec 2026: added the Cope family's 34% (Derek, 15 Dec 2026).
 - v1, 13 Dec 2026: created; Steel Woods content moved from woods-ops/Ops_Facts_v1.
