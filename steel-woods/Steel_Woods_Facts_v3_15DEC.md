@@ -24,6 +24,11 @@ Settled as of 15 Dec 2026. Moved here from woods-ops/ when The Steel Woods got i
 - 3LP released 4 Dec 2026. "Vintage Gold" variant; D2C $65 Gold / $50 Black; cover redrawn by Karla Sanders.
 - Talia runs Woods' own Meta ads for it (lookalike from ~19k fans), separate from Thirty Tigers' ads.
 
+## Social direction
+- 2027: The Steel Woods' social strategy moves more toward a Rowdy legacy page (Derek, 15 Dec 2026).
+- Dig up the guitar lesson videos Rowdy did on Facebook Live and share them on YouTube (Derek, 15 Dec 2026). Assigned to Talia.
+
 ## Change log
+- v3, 15 Dec 2026: added Social direction: 2027 Rowdy legacy page; Rowdy's Facebook Live guitar lessons to YouTube (Derek, 15 Dec).
 - v2, 15 Dec 2026: added the Cope family's 34% (Derek, 15 Dec 2026).
 - v1, 13 Dec 2026: created; Steel Woods content moved from woods-ops/Ops_Facts_v1.
