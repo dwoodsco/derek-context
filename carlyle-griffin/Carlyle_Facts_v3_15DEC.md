@@ -16,6 +16,7 @@ Settled as of 15 Dec 2026. Her name is always spelled CARLYLE.
 ## Labels
 - Sony: Jason McCall; first meeting done by 12 Oct 2026. Text and phone only; nothing in email.
 - Lady Luck (Bob) pulled its offer 17 Sep 2026.
+- ONErpm: Ryan Cunningham is in on working with Carlyle (Derek's call with Ryan, 15 Dec 2026). Ryan wants to meet with Derek and Carlyle at the start of 2027. No terms, song or release date agreed yet. Her current distribution stays as listed under Team until a switch is made.
 
 ## Shows
 - December 2026 Hunter Flynn support run: confirmed. She drives herself to Nashville (10 Dec) and Huntsville (11 Dec), then rides in Hunter's van.
@@ -29,5 +30,6 @@ Settled as of 15 Dec 2026. Her name is always spelled CARLYLE.
 - 7 Dec 2026: Derek told Carlyle he's going all in on Meridyan and stepping away from TRIPPP (asked her to keep it private). He's staying on with her.
 
 ## Change log
+- v3, 15 Dec 2026: ONErpm (Ryan Cunningham) is in on Carlyle; start-of-2027 meeting with Derek and Carlyle (Derek, 15 Dec).
 - v2, 15 Dec 2026: NoMad buyout dropped because of its ~$85K bar minimum (Derek, 15 Dec). Andy confirmed for the music video.
 - v1, 13 Dec 2026: created from the Carlyle handoff.
