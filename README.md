@@ -33,7 +33,7 @@ Anything in a `drafts/` folder is not settled.
 | `joe-jenneman/drafts/Open_Items_v3_14DEC.md` | DRAFT: Joe open items |
 | `carlyle-griffin/Carlyle_Facts_v1_13DEC.md` | Carlyle's team, how she operates, labels, shows, funding |
 | `carlyle-griffin/drafts/Open_Items_v1_13DEC.md` | DRAFT: Carlyle open items |
-| `steel-woods/Steel_Woods_Facts_v1_13DEC.md` | Ownership, Thirty Tigers, exit plan, webstore and merch, Straw 10-year |
+| `steel-woods/Steel_Woods_Facts_v2_15DEC.md` | Ownership, Thirty Tigers, exit plan, webstore and merch, Straw 10-year |
 | `steel-woods/drafts/Open_Items_v1_13DEC.md` | DRAFT: Shopify money, valuation, Wes buyout, HBV after Jan 1 |
 | `woods-ops/Ops_Facts_v3_13DEC.md` | Entities, banking, business manager, Wes Bayliss solo, Conway office, TRIPPP handover |
 | `woods-ops/drafts/Open_Items_v3_13DEC.md` | DRAFT: Ops open items |
@@ -42,6 +42,7 @@ Anything in a `drafts/` folder is not settled.
 | `personal/Personal_Basics_v1_13DEC.md` | What the Personal project covers; Mineral Wells timing |
 
 ## Change log
+- v5, 15 Dec 2026: steel-woods facts updated to v2 (Cope family 34%).
 - v4, 13 Dec 2026: angel round size settled; file versions updated.
 - v3, 13 Dec 2026: added meridyan-health, meridyan-taxprep, meridyan-partners, meridyan-founder-terms, meridyan-product, woods-staff.
 - v2, 13 Dec 2026: added steel-woods/ and personal/; Steel Woods moved out of woods-ops/.
