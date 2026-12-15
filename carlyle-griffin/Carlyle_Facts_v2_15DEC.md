@@ -1,6 +1,6 @@
 # Carlyle Griffin: settled facts
 
-Settled as of 13 Dec 2026. Her name is always spelled CARLYLE.
+Settled as of 15 Dec 2026. Her name is always spelled CARLYLE.
 
 ## Team
 - Counsel: Derek Crownover and Willie Jones, Loeb & Loeb. Verbal: Loeb gets paid once Carlyle is in a position to pay.
@@ -19,7 +19,7 @@ Settled as of 13 Dec 2026. Her name is always spelled CARLYLE.
 
 ## Shows
 - December 2026 Hunter Flynn support run: confirmed. She drives herself to Nashville (10 Dec) and Huntsville (11 Dec), then rides in Hunter's van.
-- NoMad at Park MGM (Las Vegas): approach as a private event / buyout, not as booked talent (25 Nov 2026).
+- NoMad at Park MGM (Las Vegas): off (15 Dec 2026). Derek believes the bar minimum is about $85,000. The 25 Nov plan was to approach it as a private event / buyout. A different venue is needed for the music video.
 
 ## Funding
 - Funding talks with Rahul for Carlyle stay separate from Meridyan (1 Dec 2026).
@@ -28,4 +28,5 @@ Settled as of 13 Dec 2026. Her name is always spelled CARLYLE.
 - 7 Dec 2026: Derek told Carlyle he's going all in on Meridyan and stepping away from TRIPPP (asked her to keep it private). He's staying on with her.
 
 ## Change log
+- v2, 15 Dec 2026: NoMad buyout dropped because of its ~$85K bar minimum (Derek, 15 Dec).
 - v1, 13 Dec 2026: created from the Carlyle handoff.
