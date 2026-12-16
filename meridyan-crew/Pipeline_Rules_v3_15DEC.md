@@ -41,7 +41,7 @@ Settled as of 15 Dec 2026.
 | Morgan Wade | Clint (TM) | ~10 (rough estimate) |
 | Joe Samba | Joe Samba (artist) | ~6 (rough estimate) |
 | Larry Fleet | Les Hall (day-to-day manager); crew: Ian (TM/monitors), Brandon Helsom (FOH), Brian Wood (merch), Nicole Murphy (photo); band: Dennis Drummond (lead guitar), Eric Randolph (keys), Eric Brown (bass), Cooper Hefley (drums), fifth band member unnamed | 10 on the road |
-| Travis Tritt | Mark Hivley (TM), Danny Poland (FOH), Mike Leone (monitors), Derek Parker (lighting director; came to the Meridyan hang), Trevor Orchard (stage manager/tech), Bud Phillips (guitar tech), Chuck Ryer (bus driver, employed by Pioneer); band: Wyndall Cox (guitar, original member), Jared Decker (keys, 25 years), Brian Arrowood (fiddle/mandolin/utility), Jason Duggans (bass), Josh Day (drums, leaving next year), Kyle Leverson (steel guitar, not going back out, to be replaced) | at least 13 (13 named) |
+| Travis Tritt | Mark Hivley (TM), Danny Poland (FOH), Mike Leone (monitors), Derek Parker (lighting director; came to the Meridyan hang), Trevor Orchard (stage manager/tech), Bud Phillips (guitar tech), Chuck Ryer (bus driver, employed by Pioneer), Robby (truck driver); band: Wyndall Cox (guitar, original member), Jared Decker (keys, 25 years), Brian Arrowood (fiddle/mandolin/utility), Jason Duggans (bass), Josh Day (drums, leaving next year), Kyle Leverson (steel guitar, not going back out, to be replaced) | at least 14 (14 named) |
 | Zach Top | Stephen Van Etten (monitor engineer) | 10 minimum (rough estimate) |
 | Yelawolf | Caleb Owens (lead guitar) | ~10 (rough estimate) |
 | Cooper Alan | Cooper Alan (artist; filled out the Meridyan survey, not spoken to directly); Chris King (business manager) | ~10 (rough estimate) |
