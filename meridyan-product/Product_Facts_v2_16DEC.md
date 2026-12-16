@@ -19,9 +19,10 @@ Settled as of 16 Dec 2026.
 ## Crew pricing (Derek, 16 Dec 2026)
 - Subscription per crew member:
   - **Free:** basic home budgeting tools.
-  - **Tier 1:** $5.99 a year.
-  - **Tier 2:** $1,000 a year.
-- At this level the member no longer needs an accountant. Meridyan handles all tax filing, all back-office invoicing and the business management tools, including payroll.
+  - **Tier 1:** $599 a year.
+  - **Tier 2:** $999 a year.
+- At Tier 2 the member no longer needs an accountant. Meridyan handles all tax filing, all back-office invoicing and the business management tools, including payroll.
+- These match the Blueprint pricing draft (Pricing Page v1.2, 14 Dec): Member is $599 and Member Plus is $999, each plus a Service Fee. The Blueprint still labels its prices "not decided".
 
 ## Customer-facing materials (Derek, 16 Dec 2026)
 - Name Warp and Drake once, for credibility. Everywhere else, and in every side-by-side comparison, say only "Meridyan".
