@@ -7,6 +7,9 @@ Not settled. Do not quote as fact.
 - Meridyan tags and a healthcare tab in the app to host the survey.
 - App rename: Meridyan, or Enterwoods/Meridyan (coordinate with woods-platform/).
 - Quantizr's coming bank partnership for crew/vendor payments: competitor or partner?
+- What a payroll-only client pays (16 Dec).
+- Whether Warp's $1M payroll tax compliance guarantee (13 Nov 2026) reaches Meridyan's clients, and on what conditions. Derek is unsure (16 Dec).
 
 ## Change log
+- v2, 16 Dec 2026: added the open pricing and guarantee questions from the ADP comparison thread.
 - v1, 13 Dec 2026: created.
