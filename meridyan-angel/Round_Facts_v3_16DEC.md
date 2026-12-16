@@ -15,7 +15,7 @@ Settled as of 13 Dec 2026.
 - Per David, the cap table is formalized only once the round comes in. Derek confirms his terms at that point (see meridyan-company/).
 
 ## How Derek pitches
-- Says he's "working with Meridyan to help bring affordable health insurance," not that he's a founder.
+- Derek is a founder of Meridyan (settled by Derek, 16 Dec 2026).
 
 ## Investors and prospects (settled facts only)
 - **Evan Weiss:** got first look. A true one-pager, no unconfirmed traction claims. His co-investor dropped out 17 Sep 2026, bringing his check to about $25K. He wants a product demo and deck walkthrough first, plus team background. He has the SAFE terms and team sheet; he has never received the cap table.
@@ -32,5 +32,6 @@ Settled as of 13 Dec 2026.
 - Pitch deck, one-sheet: to be copied into `Derek HQ\Meridyan\` (Phase 3 decision 13).
 
 ## Change log
+- v3, 16 Dec 2026: Derek settled that he is a founder of Meridyan; replaced the "not a founder" pitch line.
 - v2, 13 Dec 2026: round size settled by Derek: $400K total, $150K received, $250K to raise.
 - v1, 13 Dec 2026: created from both Angel Round handoffs.

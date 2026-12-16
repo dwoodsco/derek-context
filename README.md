@@ -8,11 +8,11 @@ Anything in a `drafts/` folder is not settled.
 |---|---|
 | `CLAUDE.md` | How every Claude session reads and changes this repo |
 | `shared/Accounts_and_Connectors_v2_13DEC.md` | Email accounts, shared folder path, connectors, GitHub repos |
-| `shared/Working_Style_v1_13DEC.md` | How Claude works with Derek; Derek's email voice; name spellings |
+| `shared/Working_Style_v2_16DEC.md` | How Claude works with Derek; Derek's email voice; name spellings |
 | `shared/People_Directory_v3_13DEC.md` | Who's who, and which project owns each relationship |
-| `shared/Meridyan_Brand_v1_16DEC.md` | Meridyan brand for every Meridyan project: positioning lines, desks and colours, wordmark, type, layout (from Pitch Deck v3.50) |
+| `shared/Meridyan_Brand_v2_16DEC.md` | Meridyan brand for every Meridyan project: positioning lines, desks and colours, wordmark, type, layout (from Pitch Deck v3.50) |
 | `chief-of-staff/Operating_Basics_v3_13DEC.md` | Roster, the two goals, daily brief format, source hierarchy, governance doc IDs |
-| `meridyan-angel/Round_Facts_v2_13DEC.md` | Round size, terms, how Derek pitches, settled investor facts |
+| `meridyan-angel/Round_Facts_v3_16DEC.md` | Round size, terms, how Derek pitches, settled investor facts |
 | `meridyan-angel/drafts/Open_Questions_v3_13DEC.md` | DRAFT: prospects in motion |
 | `meridyan-crew/Pipeline_Rules_v2_13DEC.md` | 75-crew goal, pipeline rules, camps |
 | `meridyan-crew/drafts/Open_Items_v1_13DEC.md` | DRAFT: count, pricing, action list |
