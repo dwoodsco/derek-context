@@ -40,7 +40,7 @@ Settled as of 15 Dec 2026.
 | Marcus King Band | Andy Hawkes (photo/video) | 10 minimum (rough estimate) |
 | Morgan Wade | Clint (TM) | ~10 (rough estimate) |
 | Joe Samba | Joe Samba (artist) | ~6 (rough estimate) |
-| Larry Fleet | Les Hall (day-to-day manager) | 10 on payroll |
+| Larry Fleet | Les Hall (day-to-day manager); crew: Ian (TM/monitors), Brandon Helsom (FOH), Brian Wood (merch), Nicole Murphy (photo); band: Dennis Drummond (lead guitar), Eric Randolph (keys), Eric Brown (bass), Cooper Hefley (drums), fifth band member unnamed | 10 on the road |
 | Travis Tritt | Derek Parker (production; came to the Meridyan hang), Josh Day (drummer, leaving next year) | ~10 (rough estimate) |
 | Zach Top | Stephen Van Etten (monitor engineer) | 10 minimum (rough estimate) |
 | Yelawolf | Caleb Owens (lead guitar) | ~10 (rough estimate) |
@@ -60,7 +60,7 @@ Settled as of 15 Dec 2026.
 - Live map: Crew map artifact (DRAFT), for the Meridyan Blueprint.
 
 ## Change log
-- v3 addendum, 16 Dec 2026: Cody Jinks crew roster from Derek; all crew employed by Cody; Andy Hawkes spelling corrected; Red Clay Strays, Chris Young and Blake Shelton set to ~20 crew each (rough estimates); Gretchen Wilson crew roster.
+- v3 addendum, 16 Dec 2026: Cody Jinks crew roster from Derek; all crew employed by Cody; Andy Hawkes spelling corrected; Red Clay Strays, Chris Young and Blake Shelton set to ~20 crew each (rough estimates); Gretchen Wilson crew roster; Larry Fleet crew roster.
 - v3, 15 Dec 2026: Red Clay Strays 65 → 60; Chris Young and Blake Shelton split (Chris Alderman TM for Chris Young, PM for Blake Shelton); Randy's camp is Randy Houser; added Sons of Habit, Gretchen Wilson, Marcus King Band, Morgan Wade, Joe Samba; standard crew roles; Jamey Johnson ~20 → ~15 with Garrett Hill; Red Clay Strays manager and booking agent in contact; Adam Hood in contact directly; added Larry Fleet, Travis Tritt, Zach Top, Yelawolf, Cooper Alan, Stephen Wilson Jr.; goal raised to 100 employees; rough crew-size estimates for camps without finals; Cody Jinks names (Sal is Alex Salverian, Logan Hacker day-to-day); Cody Jinks size confirmed at 24 including band (was ~30); business managers Tate Henshaw and Brian Smith; corrected spellings of Zach Top and Stephen Van Etten. Source: Derek in the Crew map thread.
 - v2, 13 Dec 2026: UHC quote and Warp details moved to meridyan-health/.
 - v1, 13 Dec 2026: created from both Crew Pipeline handoffs and the Phase 2 decisions.
