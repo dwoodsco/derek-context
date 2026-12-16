@@ -24,12 +24,13 @@ Settled as of 16 Dec 2026.
   - **Tier 1:** $599 a year.
   - **Tier 2:** $999 a year.
 - At Tier 2 the member no longer needs an accountant. Meridyan handles all tax filing, all back-office invoicing and the business management tools, including payroll.
-- These match the Blueprint pricing draft (Pricing Page v1.2, 14 Dec): Member is $599 and Member Plus is $999, each plus a Service Fee. Pricing is still being worked out (Derek, 16 Dec).
+- No Service Fee on top of either tier, as in the Business Manager FAQ v1.2 (Derek, 16 Dec). The Blueprint pricing draft (Pricing Page v1.2, 14 Dec) still adds a Service Fee; go by the FAQ. Pricing is still being worked out (Derek, 16 Dec).
 
 ## Customer-facing materials (Derek, 16 Dec 2026)
 - Name Warp and Drake once, for credibility. Everywhere else, and in every side-by-side comparison, say only "Meridyan".
 
 ## Change log
+- v4, 16 Dec 2026: tiers carry no Service Fee, matching the Business Manager FAQ v1.2. Source: Derek in "Compare – ADP vs Meridyan for biz manager".
 - v3, 16 Dec 2026: Free tier contents from the Blueprint; pricing noted as still being worked out. Source: Derek in "Compare – ADP vs Meridyan for biz manager".
 - v2, 16 Dec 2026: added the crew service options, Warp Pro, crew pricing tiers and the vendor-naming rule. Source: Derek in the "Compare – ADP vs Meridyan for biz manager" thread.
 - v1, 13 Dec 2026: created.
