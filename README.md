@@ -26,7 +26,7 @@ Anything in a `drafts/` folder is not settled.
 | `meridyan-partners/drafts/Open_Items_v1_13DEC.md` | DRAFT: partner follow-ups and unstarted ideas |
 | `meridyan-founder-terms/Founder_Terms_Facts_v1_13DEC.md` | Lawyers, cap table timing |
 | `meridyan-founder-terms/drafts/Terms_and_Position_v1_13DEC.md` | DRAFT: formation terms, Derek's position |
-| `meridyan-product/Product_Facts_v3_16DEC.md` | What Meridyan is, launch scope, system-of-record work, waitlist |
+| `meridyan-product/Product_Facts_v4_16DEC.md` | What Meridyan is, launch scope, system-of-record work, waitlist |
 | `meridyan-product/drafts/Open_Items_v2_16DEC.md` | DRAFT: waitlist page, uploads, healthcare tab, rename, Quantizr |
 | `meridyan-sales/Sales_Marketing_Facts_v1_16DEC.md` | Customer/partner collateral, how Derek pitches, where materials live |
 | `meridyan-sales/drafts/Open_Items_v1_16DEC.md` | DRAFT: collateral inventory, Rockforce one-sheet, pricing language |
