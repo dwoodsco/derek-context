@@ -43,6 +43,7 @@ Anything in a `drafts/` folder is not settled.
 | `personal/Personal_Basics_v1_13DEC.md` | What the Personal project covers; Mineral Wells timing |
 
 ## Change log
+- v8, 16 Dec 2026: Working_Style v2, Round_Facts v3, Meridyan_Brand v2 (Derek is a founder of Meridyan).
 - v7, 16 Dec 2026: added shared/Meridyan_Brand_v1_16DEC.md.
 - v6, 15 Dec 2026: steel-woods facts updated to v3 (2027 social direction).
 - v5, 15 Dec 2026: steel-woods facts updated to v2 (Cope family 34%).
