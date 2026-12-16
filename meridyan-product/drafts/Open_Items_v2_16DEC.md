@@ -7,8 +7,7 @@ Not settled. Do not quote as fact.
 - Meridyan tags and a healthcare tab in the app to host the survey.
 - App rename: Meridyan, or Enterwoods/Meridyan (coordinate with woods-platform/).
 - Quantizr's coming bank partnership for crew/vendor payments: competitor or partner?
-- Whether payroll only is offered and what it costs. The Blueprint's crew model has Meridyan Technologies, Inc. as the only employer and no payroll-only option (16 Dec).
-- Whether customer sheets show the touring act's fee: the Blueprint draft has $129 an act a month plus $35 a crew member a month (16 Dec).
+- What a payroll-only client pays (16 Dec).
 - Whether Warp's $1M payroll tax compliance guarantee (13 Nov 2026) reaches Meridyan's clients, and on what conditions. Derek is unsure (16 Dec).
 
 ## Change log

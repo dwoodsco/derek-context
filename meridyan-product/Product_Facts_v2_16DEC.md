@@ -15,6 +15,8 @@ Settled as of 16 Dec 2026.
   - **Payroll only.** The client stays the employer and Meridyan runs payroll on Warp.
   - **Full employer.** Crew become Meridyan W-2 employees. Meridyan is the common-law employer: W-2 salary, health insurance, 401(k) and benefits. Each crew member stays tied to the artist, and the artist maintains that relationship.
 - Payroll and payroll-tax compliance run on **Warp Pro**, not Starter.
+- Payroll only is offered. The Blueprint's crew model doesn't show it yet because the Blueprint hasn't been updated (Derek, 16 Dec 2026).
+- Customer materials say a crew member no longer needs an accountant. Derek: accountants are different from business managers, so this doesn't undercut the business manager.
 
 ## Crew pricing (Derek, 16 Dec 2026)
 - Subscription per crew member:
