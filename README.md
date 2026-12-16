@@ -28,6 +28,8 @@ Anything in a `drafts/` folder is not settled.
 | `meridyan-founder-terms/drafts/Terms_and_Position_v1_13DEC.md` | DRAFT: formation terms, Derek's position |
 | `meridyan-product/Product_Facts_v2_16DEC.md` | What Meridyan is, launch scope, system-of-record work, waitlist |
 | `meridyan-product/drafts/Open_Items_v2_16DEC.md` | DRAFT: waitlist page, uploads, healthcare tab, rename, Quantizr |
+| `meridyan-sales/Sales_Marketing_Facts_v1_16DEC.md` | Customer/partner collateral, how Derek pitches, where materials live |
+| `meridyan-sales/drafts/Open_Items_v1_16DEC.md` | DRAFT: collateral inventory, Rockforce one-sheet, pricing language |
 | `woods-platform/Platform_Facts_v1_13DEC.md` | Woods governance, SI decisions, build state, show page direction |
 | `woods-platform/drafts/Open_Items_v1_13DEC.md` | DRAFT: DOC-1, merch tier, rename, data work |
 | `joe-jenneman/Joe_Facts_v2_14DEC.md` | Joe's business, distribution, releases, shows, press list |
@@ -43,6 +45,7 @@ Anything in a `drafts/` folder is not settled.
 | `personal/Personal_Basics_v1_13DEC.md` | What the Personal project covers; Mineral Wells timing |
 
 ## Change log
+- 16 Dec 2026: added meridyan-sales/ for the new Sales & Marketing project.
 - v7, 16 Dec 2026: added shared/Meridyan_Brand_v1_16DEC.md.
 - v6, 15 Dec 2026: steel-woods facts updated to v3 (2027 social direction).
 - v5, 15 Dec 2026: steel-woods facts updated to v2 (Cope family 34%).
