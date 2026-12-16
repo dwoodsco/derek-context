@@ -25,8 +25,8 @@ Anything in a `drafts/` folder is not settled.
 | `meridyan-partners/drafts/Open_Items_v1_13DEC.md` | DRAFT: partner follow-ups and unstarted ideas |
 | `meridyan-founder-terms/Founder_Terms_Facts_v1_13DEC.md` | Lawyers, cap table timing |
 | `meridyan-founder-terms/drafts/Terms_and_Position_v1_13DEC.md` | DRAFT: formation terms, Derek's position |
-| `meridyan-product/Product_Facts_v1_13DEC.md` | What Meridyan is, launch scope, system-of-record work, waitlist |
-| `meridyan-product/drafts/Open_Items_v1_13DEC.md` | DRAFT: waitlist page, uploads, healthcare tab, rename, Quantizr |
+| `meridyan-product/Product_Facts_v2_16DEC.md` | What Meridyan is, launch scope, system-of-record work, waitlist |
+| `meridyan-product/drafts/Open_Items_v2_16DEC.md` | DRAFT: waitlist page, uploads, healthcare tab, rename, Quantizr |
 | `woods-platform/Platform_Facts_v1_13DEC.md` | Woods governance, SI decisions, build state, show page direction |
 | `woods-platform/drafts/Open_Items_v1_13DEC.md` | DRAFT: DOC-1, merch tier, rename, data work |
 | `joe-jenneman/Joe_Facts_v2_14DEC.md` | Joe's business, distribution, releases, shows, press list |
