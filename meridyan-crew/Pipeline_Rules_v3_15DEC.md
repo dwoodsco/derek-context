@@ -31,7 +31,7 @@ Settled as of 15 Dec 2026.
 | Chris Young | Chris Alderman (TM) | ~60 across Chris Young and Blake Shelton |
 | Blake Shelton | Chris Alderman (PM) | (see Chris Young) |
 | Blackberry Smoke | Trey Wilson (call done 10 Dec) | 130+ shows/yr |
-| Cody Jinks | Brad | ~30, all contract |
+| Cody Jinks | Brad Gaines (TM), Alex Salverian (PM), Logan Hacker (day-to-day manager) | ~30, all contract |
 | Jamey Johnson | Garrett Hill (production engineer) | ~15 |
 | Adam Hood | Adam Hood (artist) | 5–10 |
 | Randy Houser | Tyler Powers (lead guitar), Jason Kott (bass) | 8–10 |
@@ -40,13 +40,22 @@ Settled as of 15 Dec 2026.
 | Marcus King Band | Andy Hawk (photo/video) | — |
 | Morgan Wade | Clint (TM) | — |
 | Joe Samba | Joe Samba (artist) | — |
-| Others named | Larry Fleet's day-to-day, Junior's camp, Travis Tritt (via Josh), Steven Vanett, Zach Topps, Tate (Atlanta), Brian, Noah, Logan, Chris King | — |
+| Larry Fleet | Les Hall (day-to-day manager) | 10 on payroll |
+| Travis Tritt | Derek (production), Josh Day (drummer, leaving next year) | — |
+| Zach Top | Stephen Van Etten (monitor engineer) | — |
+| Others named | Junior's camp, Noah, Chris King | — |
+
+## Business managers (champions)
+| Name | Firm | Notes |
+|---|---|---|
+| Tate Henshaw | Arc Biz Mgmt | 60% of clients on payroll; uses ADP; tax notices are a hassle but ADP handles them well |
+| Brian Smith | BriBiz | Call set for Thu 17 Dec 2026 |
 
 ## Crew map
 - Standard roles tracked per camp: tour manager, production manager, front of house engineer, monitor engineer, merchandise rep, driver.
 - Live map: Crew map artifact (DRAFT), for the Meridyan Blueprint.
 
 ## Change log
-- v3, 15 Dec 2026: Red Clay Strays 65 → 60; Chris Young and Blake Shelton split (Chris Alderman TM for Chris Young, PM for Blake Shelton); Randy's camp is Randy Houser; added Sons of Habit, Gretchen Wilson, Marcus King Band, Morgan Wade, Joe Samba; standard crew roles; Jamey Johnson ~20 → ~15 with Garrett Hill; Red Clay Strays manager and booking agent in contact; Adam Hood in contact directly. Source: Derek in the Crew map thread.
+- v3, 15 Dec 2026: Red Clay Strays 65 → 60; Chris Young and Blake Shelton split (Chris Alderman TM for Chris Young, PM for Blake Shelton); Randy's camp is Randy Houser; added Sons of Habit, Gretchen Wilson, Marcus King Band, Morgan Wade, Joe Samba; standard crew roles; Jamey Johnson ~20 → ~15 with Garrett Hill; Red Clay Strays manager and booking agent in contact; Adam Hood in contact directly; added Larry Fleet, Travis Tritt, Zach Top; Cody Jinks names (Sal is Alex Salverian, Logan Hacker day-to-day); business managers Tate Henshaw and Brian Smith; corrected spellings of Zach Top and Stephen Van Etten. Source: Derek in the Crew map thread.
 - v2, 13 Dec 2026: UHC quote and Warp details moved to meridyan-health/.
 - v1, 13 Dec 2026: created from both Crew Pipeline handoffs and the Phase 2 decisions.
