@@ -10,6 +10,7 @@ Anything in a `drafts/` folder is not settled.
 | `shared/Accounts_and_Connectors_v2_13DEC.md` | Email accounts, shared folder path, connectors, GitHub repos |
 | `shared/Working_Style_v1_13DEC.md` | How Claude works with Derek; Derek's email voice; name spellings |
 | `shared/People_Directory_v3_13DEC.md` | Who's who, and which project owns each relationship |
+| `shared/Meridyan_Brand_v1_16DEC.md` | Meridyan brand for every Meridyan project: positioning lines, desks and colours, wordmark, type, layout (from Pitch Deck v3.50) |
 | `chief-of-staff/Operating_Basics_v3_13DEC.md` | Roster, the two goals, daily brief format, source hierarchy, governance doc IDs |
 | `meridyan-angel/Round_Facts_v2_13DEC.md` | Round size, terms, how Derek pitches, settled investor facts |
 | `meridyan-angel/drafts/Open_Questions_v3_13DEC.md` | DRAFT: prospects in motion |
@@ -42,6 +43,7 @@ Anything in a `drafts/` folder is not settled.
 | `personal/Personal_Basics_v1_13DEC.md` | What the Personal project covers; Mineral Wells timing |
 
 ## Change log
+- v7, 16 Dec 2026: added shared/Meridyan_Brand_v1_16DEC.md.
 - v6, 15 Dec 2026: steel-woods facts updated to v3 (2027 social direction).
 - v5, 15 Dec 2026: steel-woods facts updated to v2 (Cope family 34%).
 - v4, 13 Dec 2026: angel round size settled; file versions updated.
