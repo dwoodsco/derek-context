@@ -1,6 +1,6 @@
 # Working style: how Claude works with Derek, and how Derek writes
 
-Settled as of 13 Dec 2026.
+Settled as of 16 Dec 2026.
 
 ## Claude's analysis and commentary
 - Give the finding and the reasoning. No verdicts, no coaching on Derek's business, no "smartest person in the room" tone. He has the relationships and context; state what was found and let him judge it.
@@ -16,7 +16,8 @@ Settled as of 13 Dec 2026.
 - Direct, conversational, concise. Don't over-explain.
 - Holiday greetings: once per thread, never repeated in later replies.
 - Delegation and handoff drafts spell out each task, what to open, the deliverable and the due date. Derek assumes people see what he sees; they don't.
-- Meridyan mail goes from derek@meridyan.io; management mail from derek@woodsmusic.com.
+- Sender address: people who already know Derek from Woods get Meridyan mail from derek@woodsmusic.com. Use derek@meridyan.io only for people new to Derek. No Meridyan branding push until it's much bigger (Derek, 16 Dec 2026).
+- Management mail goes from derek@woodsmusic.com.
 - In Meridyan outreach Derek says he's "working with Meridyan to help bring affordable health insurance," rather than calling himself a founder.
 
 ## Names
@@ -24,4 +25,5 @@ Settled as of 13 Dec 2026.
 - Rahul (prospective Meridyan angel; also in Carlyle's funding talks): spelled Rahul.
 
 ## Change log
+- v2, 16 Dec 2026: sender-address rule. Woods contacts get Meridyan mail from derek@woodsmusic.com; derek@meridyan.io only for new contacts. Source: Derek in the "Tate Henshaw – follow-up email with FAQ and ADP comparison" thread.
 - v1, 13 Dec 2026: created from account preferences and the Chief of Staff handoff.
