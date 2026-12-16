@@ -41,7 +41,7 @@ Settled as of 15 Dec 2026.
 | Morgan Wade | Clint (TM) | — |
 | Joe Samba | Joe Samba (artist) | — |
 | Larry Fleet | Les Hall (day-to-day manager) | 10 on payroll |
-| Travis Tritt | Derek (production), Josh Day (drummer, leaving next year) | — |
+| Travis Tritt | Derek Parker (production; came to the Meridyan hang), Josh Day (drummer, leaving next year) | — |
 | Zach Top | Stephen Van Etten (monitor engineer) | — |
 | Yelawolf | Caleb Owens (lead guitar) | — |
 | Others named | Junior's camp, Noah, Chris King | — |
