@@ -36,7 +36,7 @@ Settled as of 15 Dec 2026.
 | Adam Hood | Adam Hood (artist) | 5–10 |
 | Randy Houser | Tyler Powers (lead guitar), Jason Kott (bass) | ~10 (rough estimate) |
 | Sons of Habit | Noah Patrick (lead guitar) | 10 minimum (rough estimate) |
-| Gretchen Wilson | Louie Newman (drummer, day-to-day manager), Johnny Stanton (bass), Cole Phillips (guitar), Josh Kovach (guitar), Emmy Gerdy (fiddle/acoustic), Nick Riser (monitors, stage manager, tech), Christian Santengelo (FOH), Christian Van Zant (merch; Johnny Van Zant's daughter, runs a merch company), plus a second merch person (unnamed) | ~10 on the road |
+| Gretchen Wilson | Louie Newman (drummer, day-to-day manager, tour manager), Johnny Stanton (bass), Cole Phillips (guitar), Josh Kovach (guitar), Emmy Gerdy (fiddle/acoustic), Nick Riser (monitors, production manager, stage manager, tech), Christian Santengelo (FOH), Christian Van Zant (merch; Johnny Van Zant's daughter, runs a merch company), plus a second merch person (unnamed) | ~10 on the road |
 | Marcus King Band | Andy Hawkes (photo/video) | 10 minimum (rough estimate) |
 | Morgan Wade | Clint (TM) | ~10 (rough estimate) |
 | Joe Samba | Joe Samba (artist) | ~6 (rough estimate) |
