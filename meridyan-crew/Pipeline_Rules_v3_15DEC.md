@@ -31,7 +31,7 @@ Settled as of 15 Dec 2026.
 | Chris Young | Chris Alderman (TM) | ~20 (rough estimate) |
 | Blake Shelton | Chris Alderman (PM) | ~20 (rough estimate) |
 | Blackberry Smoke | Trey Wilson (call done 10 Dec) | 130+ shows/yr; 10 crew minimum (rough estimate) |
-| Cody Jinks | Brad Gaines (TM), Alex Salverian (PM/stage manager), Seth Noseworthy (FOH), Luke Nelson (monitors), Joey Brewer (LD), Nick Jones and Julian Chawla (guitar techs), Mike Krull (drum tech), Greg Walker (security), Tyler Stubblefield (photography), Dan Krug (merch), 3 bus drivers and 2 truck drivers (unnamed); Logan Hacker (day-to-day manager) | 24 including band (confirmed 15 Dec); all employed by Cody |
+| Cody Jinks | Brad Gaines (TM), Alex Salverian (PM/stage manager), Seth Noseworthy (FOH), Luke Nelson (monitors), Joey Brewer (LD), Nick Jones and Julian Chawla (guitar techs), Mike Krull (drum tech), Greg Walker (security), Tyler Stubblefield (photography), Dan Krug (merch), drivers: Nino plus 4 unnamed (3 bus and 2 truck in total); Logan Hacker (day-to-day manager) | 24 including band (confirmed 15 Dec); all employed by Cody |
 | Jamey Johnson | Garrett Hill (production engineer) | ~15 |
 | Adam Hood | Adam Hood (artist) | 5–10 |
 | Randy Houser | Tyler Powers (lead guitar), Jason Kott (bass) | ~10 (rough estimate) |
