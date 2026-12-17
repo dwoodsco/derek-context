@@ -1,6 +1,16 @@
 # Woods platform: settled facts
 
-Settled as of 13 Dec 2026.
+Settled as of 17 Dec 2026.
+
+## How this project works (Derek, 17 Dec 2026)
+- The Woods · Platform Claude project replaces the ChatGPT project as the platform's brains: product strategy, architecture review, interpreting Claude Code reports, and writing paste-ready Claude Code prompts.
+- Derek runs Claude Code in the repo (Codespace) to do the editing.
+- For this project only, Claude gives proactive recommendations, not just findings. `shared/Working_Style` still governs every other project.
+
+## Priority (Derek, 17 Dec 2026)
+1. Get API connections working again: Chartmetric, Bandsintown, and the ticket-count email reader.
+2. Give Nick Boney (True Grit) manager access to TRIPPP only.
+3. Finish the settlement workflow.
 
 ## Repo and access
 - Code: `dwoodsco/woods-co-platform`. Meridyan and Meridyan's developer have access by design.
@@ -39,4 +49,5 @@ Settled as of 13 Dec 2026.
 - Steel Woods ticket-buyer CSVs and the ~19k-fan database feed the Woods system.
 
 ## Change log
+- v2, 17 Dec 2026: added how this project works and the priority order (Derek, 17 Dec 2026).
 - v1, 13 Dec 2026: created from the Woods · Platform handoff and the Phase 2 decisions.
