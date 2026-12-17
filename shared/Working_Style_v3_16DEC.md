@@ -18,12 +18,13 @@ Settled as of 16 Dec 2026.
 - Delegation and handoff drafts spell out each task, what to open, the deliverable and the due date. Derek assumes people see what he sees; they don't.
 - Sender address: people who already know Derek from Woods get Meridyan mail from derek@woodsmusic.com. Use derek@meridyan.io only for people new to Derek. No Meridyan branding push until it's much bigger (Derek, 16 Dec 2026).
 - Management mail goes from derek@woodsmusic.com.
-- In Meridyan outreach Derek says he's "working with Meridyan to help bring affordable health insurance," rather than calling himself a founder.
+- Derek is a founder of Meridyan (settled by Derek, 16 Dec 2026).
 
 ## Names
 - Carlyle Griffin: always spelled CARLYLE.
 - Rahul (prospective Meridyan angel; also in Carlyle's funding talks): spelled Rahul.
 
 ## Change log
+- v3, 16 Dec 2026: Derek settled that he is a founder of Meridyan; replaced the rule that he describes himself as "working with Meridyan" rather than as a founder. Source: Derek in the "Tim Gerst – notes for Carlyle social call" thread.
 - v2, 16 Dec 2026: sender-address rule. Woods contacts get Meridyan mail from derek@woodsmusic.com; derek@meridyan.io only for new contacts. Source: Derek in the "Tate Henshaw – follow-up email with FAQ and ADP comparison" thread.
 - v1, 13 Dec 2026: created from account preferences and the Chief of Staff handoff.

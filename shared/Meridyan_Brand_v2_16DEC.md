@@ -67,9 +67,9 @@ Desk colours are used consistently across the deck (product cards, income-statem
 
 ## Differences to know about
 - `meridyan-product/Product_Facts_v1_13DEC.md` describes Meridyan as "an AI operating system plus an employment and capital layer for one-person businesses. Music first." The deck's external line is "the full-stack employer for independent workers." Both are in the repo; neither is replaced by this file.
-- `shared/Working_Style_v1_13DEC.md`: in Meridyan outreach Derek describes himself as "working with Meridyan to help bring affordable health insurance," rather than as a founder. That rule still applies to his emails.
 - The deck's desk names (Live, Audience, Music, Money, Tax, Employment) differ from Woods' Desk names (Touring, Catalog, Merch, Fan Intelligence, Venues & Contacts, Files, Reports in woods-co-platform `CLAUDE.md`). This file does not rename Woods' Desks; that belongs to the Woods platform project.
 - The deck is marked CONFIDENTIAL. Its figures (round, valuation, traction) are owned by meridyan-angel and meridyan-crew files; take numbers from there, not from this file.
 
 ## Change log
+- v2, 16 Dec 2026: removed the note on the old "not a founder" outreach rule; Derek settled that he is a founder of Meridyan.
 - v1, 16 Dec 2026: created from Meridyan Pitch Deck v3.50 (21 Nov 2026) at Derek's direction.

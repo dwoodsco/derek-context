@@ -8,11 +8,11 @@ Anything in a `drafts/` folder is not settled.
 |---|---|
 | `CLAUDE.md` | How every Claude session reads and changes this repo |
 | `shared/Accounts_and_Connectors_v2_13DEC.md` | Email accounts, shared folder path, connectors, GitHub repos |
-| `shared/Working_Style_v2_16DEC.md` | How Claude works with Derek; Derek's email voice; sender-address rule; name spellings |
+| `shared/Working_Style_v3_16DEC.md` | How Claude works with Derek; Derek's email voice; sender-address rule; name spellings |
 | `shared/People_Directory_v3_13DEC.md` | Who's who, and which project owns each relationship |
-| `shared/Meridyan_Brand_v1_16DEC.md` | Meridyan brand for every Meridyan project: positioning lines, desks and colours, wordmark, type, layout (from Pitch Deck v3.50) |
+| `shared/Meridyan_Brand_v2_16DEC.md` | Meridyan brand for every Meridyan project: positioning lines, desks and colours, wordmark, type, layout (from Pitch Deck v3.50) |
 | `chief-of-staff/Operating_Basics_v3_13DEC.md` | Roster, the two goals, daily brief format, source hierarchy, governance doc IDs |
-| `meridyan-angel/Round_Facts_v2_13DEC.md` | Round size, terms, how Derek pitches, settled investor facts |
+| `meridyan-angel/Round_Facts_v3_16DEC.md` | Round size, terms, how Derek pitches, settled investor facts |
 | `meridyan-angel/drafts/Open_Questions_v3_13DEC.md` | DRAFT: prospects in motion |
 | `meridyan-crew/Pipeline_Rules_v2_13DEC.md` | 75-crew goal, pipeline rules, camps |
 | `meridyan-crew/drafts/Open_Items_v1_13DEC.md` | DRAFT: count, pricing, action list |
@@ -28,7 +28,7 @@ Anything in a `drafts/` folder is not settled.
 | `meridyan-founder-terms/drafts/Terms_and_Position_v1_13DEC.md` | DRAFT: formation terms, Derek's position |
 | `meridyan-product/Product_Facts_v4_16DEC.md` | What Meridyan is, launch scope, system-of-record work, waitlist |
 | `meridyan-product/drafts/Open_Items_v2_16DEC.md` | DRAFT: waitlist page, uploads, healthcare tab, rename, Quantizr |
-| `meridyan-sales/Sales_Marketing_Facts_v1_16DEC.md` | Customer/partner collateral, how Derek pitches, where materials live |
+| `meridyan-sales/Sales_Marketing_Facts_v2_16DEC.md` | Customer/partner collateral, how Derek pitches, where materials live |
 | `meridyan-sales/drafts/Open_Items_v1_16DEC.md` | DRAFT: collateral inventory, Rockforce one-sheet, pricing language |
 | `woods-platform/Platform_Facts_v1_13DEC.md` | Woods governance, SI decisions, build state, show page direction |
 | `woods-platform/drafts/Open_Items_v1_13DEC.md` | DRAFT: DOC-1, merch tier, rename, data work |
@@ -45,6 +45,7 @@ Anything in a `drafts/` folder is not settled.
 | `personal/Personal_Basics_v1_13DEC.md` | What the Personal project covers; Mineral Wells timing |
 
 ## Change log
+- v8, 16 Dec 2026: Working_Style v3, Round_Facts v3, Meridyan_Brand v2, Sales_Marketing_Facts v2 (Derek is a founder of Meridyan).
 - 16 Dec 2026: added meridyan-sales/ for the new Sales & Marketing project.
 - v7, 16 Dec 2026: added shared/Meridyan_Brand_v1_16DEC.md.
 - v6, 15 Dec 2026: steel-woods facts updated to v3 (2027 social direction).

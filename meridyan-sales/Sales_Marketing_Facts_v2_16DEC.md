@@ -7,7 +7,7 @@ Settled as of 16 Dec 2026.
 - Other projects use these materials. Investor-only materials (SAFE terms, investor sheet) stay with meridyan-angel/. The waitlist page as a product feature stays with meridyan-product/; its words live here.
 
 ## How Derek pitches (settled)
-- Derek says he's "working with Meridyan to help bring affordable health insurance," rather than calling himself a founder.
+- Derek is a founder of Meridyan (settled by Derek, 16 Dec 2026).
 - To music-industry contacts: full-stack benefits for crew and artists. They plug in and get put on payroll with healthcare and 401(k)s. AI gets a brief mention; the capital side doesn't come up.
 - Three rules, as presented to the KY Music Hall of Fame (20 Nov 2026): the artist's profit is primary, no debt, never own IP or leverage individuals' assets.
 - A founder spent 30 years as an IRS auditor; Derek treats that as credibility worth mentioning.
@@ -21,4 +21,5 @@ Settled as of 16 Dec 2026.
 - The free tax prep marketing plan stays with meridyan-taxprep/.
 
 ## Change log
+- v2, 16 Dec 2026: Derek settled that he is a founder of Meridyan; replaced the "not a founder" line.
 - v1, 16 Dec 2026: created.
