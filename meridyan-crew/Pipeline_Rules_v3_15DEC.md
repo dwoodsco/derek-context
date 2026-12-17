@@ -31,7 +31,7 @@ Settled as of 15 Dec 2026.
 | Chris Young | Chris Alderman (TM) | ~20 (rough estimate) |
 | Blake Shelton | Chris Alderman (PM) | 19 on the road: 12 crew, 6 band, 1 driver (16 Dec call) |
 | Blackberry Smoke | Trey Wilson (call done 10 Dec) | 130+ shows/yr; 10 crew minimum (rough estimate) |
-| Cody Jinks | Brad Gaines (TM), Alex Salverian (PM/stage manager), Seth Noseworthy (FOH), Luke Nelson (monitors), Joey Brewer (LD), Nick Jones and Julian Chawla (guitar techs), Mike Krull (drum tech), Greg Walker (security), Tyler Stubblefield (photography), Dan Krug (merch), drivers: Nino plus 4 unnamed (3 bus and 2 truck in total); Logan Hacker (day-to-day manager) | 24 including band (confirmed 15 Dec); all employed by Cody |
+| Cody Jinks | Brad Gaines (TM), Alex Salverian (PM/stage manager), Seth Noseworthy (FOH), Luke Nelson (monitors), Joey Brewer (LD), Nick Jones and Julian Chawla (guitar techs), Mike Krull (drum tech), Greg Walker (security), Tyler Stubblefield (photography), Dan Krug (merch), drivers: Nino plus 4 unnamed (3 bus and 2 truck in total); Logan Hacker (day-to-day manager) | 16 on the road for now: 12 named + 4 unnamed drivers, per Brad Gaines (Derek, 17 Dec; was 24 including band); all employed by Cody |
 | Jamey Johnson | Garrett Hill (production engineer) | ~15 |
 | Adam Hood | Adam Hood (artist) | 5–10 |
 | Randy Houser | Jacob Harter (TM/FOH), Isiah Arroyo (assistant TM), Josh Wagner (stage manager/guitar tech), photographer (unnamed); band: Tyler Powers (guitar), Jay Kott (bass), Mitch Greinger (harmonica/acoustic), Trey Landry (drums), CJ Colandrea (steel guitar); merch person not on Randy's payroll | 9 on payroll (5 band, 3 crew, 1 photographer) |
@@ -60,6 +60,7 @@ Settled as of 15 Dec 2026.
 - Live map: Crew map artifact (DRAFT), for the Meridyan Blueprint.
 
 ## Change log
+- v3 addendum, 17 Dec 2026: Cody Jinks set to 16 on the road for now (12 named + 4 drivers, per Brad Gaines; was 24 including band). Source: Derek in the Crew map thread.
 - v3 addendum, 16 Dec 2026: Cody Jinks crew roster from Derek; all crew employed by Cody; Andy Hawkes spelling corrected; Red Clay Strays, Chris Young and Blake Shelton set to ~20 crew each (rough estimates); Gretchen Wilson crew roster; Larry Fleet crew roster; Blake Shelton size 19 from 16 Dec call; Travis Tritt crew roster (Derek Parker is lighting director); Randy Houser crew roster (Jason Kott now Jay Kott).
 - v3, 15 Dec 2026: Red Clay Strays 65 → 60; Chris Young and Blake Shelton split (Chris Alderman TM for Chris Young, PM for Blake Shelton); Randy's camp is Randy Houser; added Sons of Habit, Gretchen Wilson, Marcus King Band, Morgan Wade, Joe Samba; standard crew roles; Jamey Johnson ~20 → ~15 with Garrett Hill; Red Clay Strays manager and booking agent in contact; Adam Hood in contact directly; added Larry Fleet, Travis Tritt, Zach Top, Yelawolf, Cooper Alan, Stephen Wilson Jr.; goal raised to 100 employees; rough crew-size estimates for camps without finals; Cody Jinks names (Sal is Alex Salverian, Logan Hacker day-to-day); Cody Jinks size confirmed at 24 including band (was ~30); business managers Tate Henshaw and Brian Smith; corrected spellings of Zach Top and Stephen Van Etten. Source: Derek in the Crew map thread.
 - v2, 13 Dec 2026: UHC quote and Warp details moved to meridyan-health/.
