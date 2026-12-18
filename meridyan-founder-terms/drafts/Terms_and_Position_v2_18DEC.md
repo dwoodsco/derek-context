@@ -7,7 +7,10 @@ Not settled. Do not quote as fact. This repo is private to Derek.
 - David: Class B, 10x voting, full acceleration if the company is sold and he's let go. No other founder has that.
 - Supersedes the September deck's 435,000 RSA shares each for Derek and Blake.
 
-## Derek's position (stated 9 Sep and 17 Oct 2026)
+## Update, 18 Dec 2026
+Derek dropped the Woods IP ask and the separate Woods vesting credit, confirmed the entity, and is not contesting David's voting control (now in Founder_Terms_Facts_v2). Still open: sale acceleration ("we talked about that, not necessarily tied to that") and the music vertical (his message was cut off).
+
+## Derek's position (stated 9 Sep and 17 Oct 2026; partly superseded 18 Dec)
 - Won't assign the Woods IP, accept the earlier 5.8% / 4.64% economics, give up product control, or give up the music vertical if the relationship fails. Plans to simply not agree rather than threaten.
 - Wants vesting credit that separates the Woods contribution from equity for future service, a music-vertical carveout/reversion structured by startup counsel, and sale acceleration for all founders.
 - 17 Oct: emailed David asking how Woods, the customers and the introductions count toward vesting, whether Woods gets its own formation document, and whether acceleration applies to all founders. No recorded answer.
@@ -20,7 +23,7 @@ Stockholders Agreement v12, Bylaws v6, Initial Board Consent v8 and WY Articles 
 - Not in any of the five: vesting or cliff, acceleration (for anyone), Woods credit, music-vertical carveout, product control, IP assignment.
 - Control terms: agreement amendable by a majority of votes; irrevocable power of attorney to David when a holder is "unavailable"; stockholder action by written consent without notice; the Class A board seat exists only if the board has three seats; drag-along requires equal pay only within a class; Derek's notice address is the company's.
 - Not provided: original Articles, vesting or IP agreements, David's employment agreement, the LLC's two fee agreements.
-- Inconsistencies: Stockholders Agreement Exhibit A leaves out Conway and Mauldin; the Articles of Amendment say no shares were issued; meridyan-company/ names the employer "Meridyan Inc." with a nonprofit letter.
+- Inconsistencies: Stockholders Agreement Exhibit A leaves out Conway and Mauldin; the Articles of Amendment say no shares were issued.
 
 ## Open items
 - David's answer on the Woods/vesting questions.
@@ -28,5 +31,5 @@ Stockholders Agreement v12, Bylaws v6, Initial Board Consent v8 and WY Articles 
 - Meridyan has access to Derek's GitHub (the full Woods code); Derek submitted the first 14 customers and is introducing David to Brandon (Conic). Factor into the asset conversation.
 
 ## Change log
-- v2, 18 Dec 2026: added the 10 Nov formation drafts section and counsel review of them.
+- v2, 18 Dec 2026: added the 10 Nov formation drafts section, counsel review of them, and Derek's 18 Dec update.
 - v1, 13 Dec 2026: created; moved from meridyan-company/drafts/.
