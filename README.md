@@ -24,8 +24,8 @@ Anything in a `drafts/` folder is not settled.
 | `meridyan-taxprep/drafts/Open_Items_v1_13DEC.md` | DRAFT: structure decision, Pioneer, confidential link |
 | `meridyan-partners/Partners_Facts_v1_13DEC.md` | Pioneer Coach, KY Music Hall of Fame, Backline, Tour Collective, Olivia Wolf |
 | `meridyan-partners/drafts/Open_Items_v1_13DEC.md` | DRAFT: partner follow-ups and unstarted ideas |
-| `meridyan-founder-terms/Founder_Terms_Facts_v2_18DEC.md` | Lawyers, cap table timing, Derek's 18 Dec decisions |
-| `meridyan-founder-terms/drafts/Terms_and_Position_v2_18DEC.md` | DRAFT: formation terms, 10 Nov drafts, Derek's position |
+| `meridyan-founder-terms/Founder_Terms_Facts_v3_18DEC.md` | Lawyers, cap table timing, Derek's 18 Dec decisions |
+| `meridyan-founder-terms/drafts/Terms_and_Position_v3_18DEC.md` | DRAFT: formation terms, 10 Nov drafts, Derek's position |
 | `meridyan-product/Product_Facts_v4_16DEC.md` | What Meridyan is, launch scope, system-of-record work, waitlist |
 | `meridyan-product/drafts/Open_Items_v2_16DEC.md` | DRAFT: waitlist page, uploads, healthcare tab, rename, Quantizr |
 | `meridyan-sales/Sales_Marketing_Facts_v2_16DEC.md` | Customer/partner collateral, how Derek pitches, where materials live |

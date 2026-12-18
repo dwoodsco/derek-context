@@ -8,7 +8,7 @@ Not settled. Do not quote as fact. This repo is private to Derek.
 - Supersedes the September deck's 435,000 RSA shares each for Derek and Blake.
 
 ## Update, 18 Dec 2026
-Derek dropped the Woods IP ask and the separate Woods vesting credit, confirmed the entity, and is not contesting David's voting control (now in Founder_Terms_Facts_v2). Still open: sale acceleration ("we talked about that, not necessarily tied to that") and the music vertical (his message was cut off).
+Derek dropped the Woods IP ask and the separate Woods vesting credit, confirmed the entity, and is not contesting David's voting control (now in Founder_Terms_Facts_v2). Later the same day he also dropped the music-vertical carveout, and decided he still wants sale acceleration but will hold off raising it.
 
 ## Derek's position (stated 9 Sep and 17 Oct 2026; partly superseded 18 Dec)
 - Won't assign the Woods IP, accept the earlier 5.8% / 4.64% economics, give up product control, or give up the music vertical if the relationship fails. Plans to simply not agree rather than threaten.
@@ -31,5 +31,6 @@ Stockholders Agreement v12, Bylaws v6, Initial Board Consent v8 and WY Articles 
 - Meridyan has access to Derek's GitHub (the full Woods code); Derek submitted the first 14 customers and is introducing David to Brandon (Conic). Factor into the asset conversation.
 
 ## Change log
+- v3, 18 Dec 2026: music vertical and acceleration settled; see Founder_Terms_Facts_v3.
 - v2, 18 Dec 2026: added the 10 Nov formation drafts section, counsel review of them, and Derek's 18 Dec update.
 - v1, 13 Dec 2026: created; moved from meridyan-company/drafts/.
