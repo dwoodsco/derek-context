@@ -4,7 +4,7 @@ Settled as of 13 Dec 2026. Split out to their own folders: meridyan-health/, mer
 
 ## Company
 - Founders: Derek Stanley, David Borlo (CEO, david@meridyan.io), Blake McDaniel, Ken Mynatt.
-- Entities: Meridyan Inc. (the employer; has its own nonprofit determination letter) and Artist Services LLC (contracts with paying clients).
+- Entities: Meridyan Technologies, Inc. (Wyoming; confirmed by Derek 18 Dec 2026) (the employer; has its own nonprofit determination letter) and Artist Services LLC (contracts with paying clients).
 
 ## Timeline
 - 1 Jan 2027: launch, led by tax prep (meridyan-taxprep/).
@@ -21,5 +21,6 @@ Settled as of 13 Dec 2026. Split out to their own folders: meridyan-health/, mer
 - To Christina Luconi (6 Dec 2026): Meridyan can legally be the employer, and day-to-day employer work scales through technology (AI, Warp, the system) rather than headcount.
 
 ## Change log
+- v3, 18 Dec 2026: employer entity name corrected to Meridyan Technologies, Inc. (Derek).
 - v2, 13 Dec 2026: health plan, tax prep, partnerships, founder terms and product moved to their own folders.
 - v1, 13 Dec 2026: created from both Company handoffs and the Phase 2 decisions.

@@ -16,7 +16,7 @@ Anything in a `drafts/` folder is not settled.
 | `meridyan-angel/drafts/Open_Questions_v3_13DEC.md` | DRAFT: prospects in motion |
 | `meridyan-crew/Pipeline_Rules_v2_13DEC.md` | 75-crew goal, pipeline rules, camps |
 | `meridyan-crew/drafts/Open_Items_v1_13DEC.md` | DRAFT: count, pricing, action list |
-| `meridyan-company/Company_Facts_v2_13DEC.md` | Founders, entities, timeline, reviewers, crew economics, comparables |
+| `meridyan-company/Company_Facts_v3_18DEC.md` | Founders, entities, timeline, reviewers, crew economics, comparables |
 | `meridyan-company/drafts/Open_Items_v2_13DEC.md` | DRAFT: crew model, emails, titles, Christina |
 | `meridyan-health/Health_Plan_Facts_v1_13DEC.md` | Health plan, carrier, Warp, UHC quote |
 | `meridyan-health/drafts/Open_Items_v1_13DEC.md` | DRAFT: ERISA review, carrier, subsidies |
@@ -24,8 +24,8 @@ Anything in a `drafts/` folder is not settled.
 | `meridyan-taxprep/drafts/Open_Items_v1_13DEC.md` | DRAFT: structure decision, Pioneer, confidential link |
 | `meridyan-partners/Partners_Facts_v1_13DEC.md` | Pioneer Coach, KY Music Hall of Fame, Backline, Tour Collective, Olivia Wolf |
 | `meridyan-partners/drafts/Open_Items_v1_13DEC.md` | DRAFT: partner follow-ups and unstarted ideas |
-| `meridyan-founder-terms/Founder_Terms_Facts_v1_13DEC.md` | Lawyers, cap table timing |
-| `meridyan-founder-terms/drafts/Terms_and_Position_v1_13DEC.md` | DRAFT: formation terms, Derek's position |
+| `meridyan-founder-terms/Founder_Terms_Facts_v2_18DEC.md` | Lawyers, cap table timing, Derek's 18 Dec decisions |
+| `meridyan-founder-terms/drafts/Terms_and_Position_v2_18DEC.md` | DRAFT: formation terms, 10 Nov drafts, Derek's position |
 | `meridyan-product/Product_Facts_v4_16DEC.md` | What Meridyan is, launch scope, system-of-record work, waitlist |
 | `meridyan-product/drafts/Open_Items_v2_16DEC.md` | DRAFT: waitlist page, uploads, healthcare tab, rename, Quantizr |
 | `meridyan-sales/Sales_Marketing_Facts_v2_16DEC.md` | Customer/partner collateral, how Derek pitches, where materials live |
