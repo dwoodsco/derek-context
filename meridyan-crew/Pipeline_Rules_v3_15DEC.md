@@ -56,12 +56,22 @@ Settled as of 15 Dec 2026.
 | Brian Smith | BriBiz | Call set for Thu 17 Dec 2026 |
 | Chris King | — | Cooper Alan's business manager |
 
+## Sign-up forecasts (Derek)
+
+Derek's forecast that each person signs up as a Meridyan customer (17 Dec 2026):
+
+| Person | Camp | Forecast |
+|---|---|---|
+| Brad Gaines | Cody Jinks | 90% |
+| Johnny Stanton | Gretchen Wilson | 90% |
+| Derek Parker | Travis Tritt | 90% |
+
 ## Crew map
 - Standard roles tracked per camp: tour manager, production manager, front of house engineer, monitor engineer, merchandise rep, driver.
 - Live map: Crew map artifact (DRAFT), for the Meridyan Blueprint.
 
 ## Change log
-- v3 addendum, 17 Dec 2026: added Alabama (20 on payroll; Tony Conway manager; Blake running point); Fletcher Foster added as Chris Young manager (Blake following up). Cody Jinks set to 16 on the road for now (12 named + 4 drivers, per Brad Gaines; was 24 including band). Source: Derek in the Crew map thread.
+- v3 addendum, 17 Dec 2026: sign-up forecasts (Brad Gaines, Johnny Stanton, Derek Parker at 90%); added Alabama (20 on payroll; Tony Conway manager; Blake running point); Fletcher Foster added as Chris Young manager (Blake following up). Cody Jinks set to 16 on the road for now (12 named + 4 drivers, per Brad Gaines; was 24 including band). Source: Derek in the Crew map thread.
 - v3 addendum, 16 Dec 2026: Cody Jinks crew roster from Derek; all crew employed by Cody; Andy Hawkes spelling corrected; Red Clay Strays, Chris Young and Blake Shelton set to ~20 crew each (rough estimates); Gretchen Wilson crew roster; Larry Fleet crew roster; Blake Shelton size 19 from 16 Dec call; Travis Tritt crew roster (Derek Parker is lighting director); Randy Houser crew roster (Jason Kott now Jay Kott).
 - v3, 15 Dec 2026: Red Clay Strays 65 → 60; Chris Young and Blake Shelton split (Chris Alderman TM for Chris Young, PM for Blake Shelton); Randy's camp is Randy Houser; added Sons of Habit, Gretchen Wilson, Marcus King Band, Morgan Wade, Joe Samba; standard crew roles; Jamey Johnson ~20 → ~15 with Garrett Hill; Red Clay Strays manager and booking agent in contact; Adam Hood in contact directly; added Larry Fleet, Travis Tritt, Zach Top, Yelawolf, Cooper Alan, Stephen Wilson Jr.; goal raised to 100 employees; rough crew-size estimates for camps without finals; Cody Jinks names (Sal is Alex Salverian, Logan Hacker day-to-day); Cody Jinks size confirmed at 24 including band (was ~30); business managers Tate Henshaw and Brian Smith; corrected spellings of Zach Top and Stephen Van Etten. Source: Derek in the Crew map thread.
 - v2, 13 Dec 2026: UHC quote and Warp details moved to meridyan-health/.
