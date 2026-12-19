@@ -21,7 +21,7 @@ Settled as of 19 Dec 2026.
 ## Pricing (Derek and David, call of 19 Dec 2026)
 - **One business package, Meridyan Full-Time Employment:** $129 a month per artist plus $50 a month per band + crew member (about $600 a year per head). Covers payroll for the whole band + crew, W-2 or 1099, on one invoice. Band + crew get no-cost access through it. (The call also says "$125 per artist" once; $129 is used.)
 - **Two individual memberships:**
-  - **Core:** about $600 a year. Real W-2 employment year-round, access to benefits, tax prep and LLC administration.
+  - **Core:** $599 a year (Derek, 19 Dec). Real W-2 employment year-round, access to benefits, tax prep and LLC administration.
   - **Pro:** the whole back office handled: K-1s, benefits and more. Price and exact contents still open.
 - If an artist signs up 100% of the band + crew, Core can drop to about $500 a year each, billed annually.
 - **No free or base tier.** Band + crew are "band + crew", not just "crew".
