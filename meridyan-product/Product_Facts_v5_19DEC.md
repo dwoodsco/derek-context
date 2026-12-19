@@ -20,10 +20,10 @@ Settled as of 19 Dec 2026.
 - Customer materials say a crew member no longer needs an accountant. Derek: accountants are different from business managers, so this doesn't undercut the business manager.
 
 ## Crew pricing (Derek, 16 Dec 2026; names 19 Dec 2026)
-- Everyone on Meridyan is a member, including those who don't pay. The tiers are named **Core**, **Plus** and **Pro**. Nothing is called "free" (Derek, 19 Dec 2026).
+- Everyone on Meridyan is a member, including those who don't pay. The tiers are named **Base**, **Core** and **Pro**. Core is the employment baseline most members are there for. Nothing is called "free" (Derek, 19 Dec 2026).
 - Subscription per crew member:
-  - **Core** (no charge): every gig invoiced, bookkeeping kept, a household budget and an income history a lender can verify (as the Blueprint lists it; Derek confirmed 16 Dec).
-  - **Plus** (was Tier 1 / Member): $599 a year.
+  - **Base** (no charge): every gig invoiced, bookkeeping kept, a household budget and an income history a lender can verify (as the Blueprint lists it; Derek confirmed 16 Dec).
+  - **Core** (was Tier 1 / Member): $599 a year.
   - **Pro** (was Tier 2 / Member Plus): $999 a year.
 - At Pro the member no longer needs an accountant. Meridyan handles all tax filing, all back-office invoicing and the business management tools, including payroll.
 - No Service Fee on top of either tier, as in the Business Manager FAQ v1.2 (Derek, 16 Dec). The Blueprint pricing draft (Pricing Page v1.2, 14 Dec) still adds a Service Fee; go by the FAQ. Pricing is still being worked out (Derek, 16 Dec).
@@ -32,7 +32,7 @@ Settled as of 19 Dec 2026.
 - Name Warp and Drake once, for credibility. Everywhere else, and in every side-by-side comparison, say only "Meridyan".
 
 ## Change log
-- v5, 19 Dec 2026: tier names Core, Plus and Pro; payroll-only pricing as a Warp pass-through. Source: Derek in "Pricing – finalize tiers for David Borlo call".
+- v5, 19 Dec 2026: tier names Base, Core and Pro; payroll-only pricing as a Warp pass-through. Source: Derek in "Pricing – finalize tiers for David Borlo call".
 - v4, 16 Dec 2026: tiers carry no Service Fee, matching the Business Manager FAQ v1.2. Source: Derek in "Compare – ADP vs Meridyan for biz manager".
 - v3, 16 Dec 2026: Free tier contents from the Blueprint; pricing noted as still being worked out. Source: Derek in "Compare – ADP vs Meridyan for biz manager".
 - v2, 16 Dec 2026: added the crew service options, Warp Pro, crew pricing tiers and the vendor-naming rule. Source: Derek in the "Compare – ADP vs Meridyan for biz manager" thread.
