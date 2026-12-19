@@ -43,8 +43,11 @@ Anything in a `drafts/` folder is not settled.
 | `woods-staff/Staff_Facts_v1_13DEC.md` | Talia, the C-01 day-to-day manager pipeline |
 | `woods-staff/drafts/Open_Items_v1_13DEC.md` | DRAFT: Lee Reeves, Talia's 5% |
 | `personal/Personal_Basics_v1_13DEC.md` | What the Personal project covers; Mineral Wells timing |
+| `personal-food/Family_Food_Basics_v1_19DEC.md` | Family meal planning: who's eating, how suggestions work, toddler safety |
+| `personal-food/drafts/Open_Questions_v1_19DEC.md` | DRAFT: allergies, likes, shopping, prep time |
 
 ## Change log
+- v9, 19 Dec 2026: added personal-food/ for the Personal · Family Food project.
 - v8, 16 Dec 2026: Working_Style v3, Round_Facts v3, Meridyan_Brand v2, Sales_Marketing_Facts v2 (Derek is a founder of Meridyan).
 - 16 Dec 2026: added meridyan-sales/ for the new Sales & Marketing project.
 - v7, 16 Dec 2026: added shared/Meridyan_Brand_v1_16DEC.md.
