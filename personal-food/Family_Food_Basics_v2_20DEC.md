@@ -15,6 +15,7 @@ Settled as of 20 Dec 2026. Kept short on purpose; add only what Derek asks to ad
 - Goal: get Riley eating more. Plan meals that include at least one food he reliably eats.
 
 ## Adult tastes
+- Sunny hates peas; keep them out of shared dishes.
 - Sunny likes fish. Derek doesn't love it, so fish is an occasional meal, not a weekly anchor.
 - Regulars: steaks and hamburgers. Sunny makes a really good bolognese. Derek wants a healthy shepherd's pie in the rotation.
 
@@ -51,5 +52,5 @@ Settled as of 20 Dec 2026. Kept short on purpose; add only what Derek asks to ad
 - Anything not yet decided: drafts/.
 
 ## Change log
-- v2, 20 Dec 2026: added Derek's answers to the open questions: no allergies, what Riley and Rex eat, adult tastes, planning goals, stores, Sunday prep, equipment, no budget, standard breakfast, 90-minute Sunday prep. Source: Derek in the "Family food – setup questions" thread.
+- v2, 20 Dec 2026: added Derek's answers to the open questions: no allergies, what Riley and Rex eat, adult tastes, planning goals, stores, Sunday prep, equipment, no budget, standard breakfast, 90-minute Sunday prep, Sunny hates peas. Source: Derek in the "Family food – setup questions" thread.
 - v1, 19 Dec 2026: created.
