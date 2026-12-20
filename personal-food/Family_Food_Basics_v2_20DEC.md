@@ -32,7 +32,7 @@ Settled as of 20 Dec 2026. Kept short on purpose; add only what Derek asks to ad
 - No weekly grocery budget.
 
 ## Prep and equipment
-- Prep day: Sunday.
+- Prep day: Sunday, about 90 minutes.
 - Equipment: slow cooker, air fryer, grill, smoker. Derek wants to use the slow cooker more: start it in the morning so dinner is done without cooking at night.
 
 ## How suggestions work
@@ -51,5 +51,5 @@ Settled as of 20 Dec 2026. Kept short on purpose; add only what Derek asks to ad
 - Anything not yet decided: drafts/.
 
 ## Change log
-- v2, 20 Dec 2026: added Derek's answers to the open questions: no allergies, what Riley and Rex eat, adult tastes, planning goals, stores, Sunday prep, equipment, no budget, standard breakfast. Source: Derek in the "Family food – setup questions" thread.
+- v2, 20 Dec 2026: added Derek's answers to the open questions: no allergies, what Riley and Rex eat, adult tastes, planning goals, stores, Sunday prep, equipment, no budget, standard breakfast, 90-minute Sunday prep. Source: Derek in the "Family food – setup questions" thread.
 - v1, 19 Dec 2026: created.
