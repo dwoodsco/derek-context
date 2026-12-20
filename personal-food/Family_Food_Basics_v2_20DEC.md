@@ -3,7 +3,7 @@
 Settled as of 20 Dec 2026. Kept short on purpose; add only what Derek asks to add.
 
 ## Who's eating
-- Two adults, Derek and Sonny, and two boys: Riley (3) and Rex (1.5, the youngest).
+- Two adults, Derek and Sunny, and two boys: Riley (3) and Rex (1.5, the youngest).
 - Derek is planning and prepping the meals.
 
 ## Allergies and foods to avoid
@@ -15,16 +15,19 @@ Settled as of 20 Dec 2026. Kept short on purpose; add only what Derek asks to ad
 - Goal: get Riley eating more. Plan meals that include at least one food he reliably eats.
 
 ## Adult tastes
-- Sonny likes fish. Derek doesn't love it, so fish is an occasional meal, not a weekly anchor.
-- Regulars: steaks and hamburgers. Sonny makes a really good bolognese. Derek wants a healthy shepherd's pie in the rotation.
+- Sunny likes fish. Derek doesn't love it, so fish is an occasional meal, not a weekly anchor.
+- Regulars: steaks and hamburgers. Sunny makes a really good bolognese. Derek wants a healthy shepherd's pie in the rotation.
 
 ## What Derek wants from planning
 - Have dinners planned so the family doesn't default to eating out.
 - Prep lunches for at least a few days at a time so lunch isn't a scramble.
 
+## Breakfast
+- Standard family breakfast, fine every day: scrambled eggs, cottage cheese, English muffins with peanut butter, fruit, orange juice. Plan lunches and dinners; breakfast only needs a plan on holidays.
+
 ## Shopping
 - Home is on Highway 100 in Nashville, near the Loveless Cafe.
-- Main store: Kroger nearby. Sonny sometimes orders Kroger pickup. They never use delivery.
+- Main store: Kroger nearby. Sunny sometimes orders Kroger pickup. They never use delivery.
 - Also: Publix on Highway 100, and Sprouts in Bellevue for a stuffed chicken only Sprouts sells.
 - No weekly grocery budget.
 
@@ -48,5 +51,5 @@ Settled as of 20 Dec 2026. Kept short on purpose; add only what Derek asks to ad
 - Anything not yet decided: drafts/.
 
 ## Change log
-- v2, 20 Dec 2026: added Derek's answers to the open questions: no allergies, what Riley and Rex eat, adult tastes, planning goals, stores, Sunday prep, equipment, no budget. Source: Derek in the "Family food – setup questions" thread.
+- v2, 20 Dec 2026: added Derek's answers to the open questions: no allergies, what Riley and Rex eat, adult tastes, planning goals, stores, Sunday prep, equipment, no budget, standard breakfast. Source: Derek in the "Family food – setup questions" thread.
 - v1, 19 Dec 2026: created.
