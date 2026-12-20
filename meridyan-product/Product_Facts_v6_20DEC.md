@@ -28,11 +28,13 @@ Settled as of 19 Dec 2026.
 - **Tax prep and payroll are promotions, not tiers:** free returns for the first 1,000, with an upgrade to Core; payroll only as a short lead-in for business managers, at Warp pass-through ($129 a month plus $35 a month per head).
 - Business managers first. Tax prep and payroll launch in January; benefits 1 Feb or 1 Mar depending on UnitedHealthcare. Solo crew sign-ups wait for the ledger, invoicing and banking engine.
 - Business managers pay nothing. No Service Fee.
+- **Artists can cover Plus for their whole band + crew from launch** (Derek, 20 Dec): an option on the artist signup card, next to the benefit allowance, at the $599-a-year membership price per person. The artist plan alone replaces payroll; covering Plus is what gives the band + crew full-time employment and benefits. Whether the 15% annual discount applies to Plus is still open.
 
 ## Customer-facing materials (Derek, 16 Dec 2026)
 - Name Warp and Drake once, for credibility. Everywhere else, and in every side-by-side comparison, say only "Meridyan".
 
 ## Change log
+- v6, 20 Dec 2026: artists can cover Plus for their whole band + crew from launch. Source: Derek in "Pricing – finalize tiers for David Borlo call".
 - v5, 19 Dec 2026: pricing from the 19 Dec call with David: one business package, Core and Pro memberships, no free tier, tax prep and payroll as promotions. Source: Derek in "Pricing – finalize tiers for David Borlo call".
 - v4, 16 Dec 2026: tiers carry no Service Fee, matching the Business Manager FAQ v1.2. Source: Derek in "Compare – ADP vs Meridyan for biz manager".
 - v3, 16 Dec 2026: Free tier contents from the Blueprint; pricing noted as still being worked out. Source: Derek in "Compare – ADP vs Meridyan for biz manager".
