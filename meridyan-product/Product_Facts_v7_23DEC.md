@@ -29,12 +29,13 @@ Settled as of 23 Dec 2026.
 - Business managers first. Tax prep and payroll launch in January; benefits 1 Feb or 1 Mar depending on UnitedHealthcare. Solo crew sign-ups wait for the ledger, invoicing and banking engine.
 - Business managers pay nothing. No Service Fee.
 - **Artists can cover Plus for their whole band + crew from launch** (Derek, 20 Dec): an option on the artist signup card, next to the benefit allowance, at the $599-a-year membership price per person. The artist plan alone replaces payroll; covering Plus is what gives the band + crew full-time employment and benefits. Whether the 15% annual discount applies to Plus is still open.
+- **Anyone on Plus is full-time, full-stack employed**, whether they are with their artist or independent. Essentials does not include employment (Derek, 23 Dec). The Blueprint's Membership Tiers, Terminology and What we are pages say otherwise as of 22 Dec; Derek is raising it with David.
 
 ## Customer-facing materials (Derek, 16 Dec 2026)
 - Name Warp and Drake once, for credibility. Everywhere else, and in every side-by-side comparison, say only "Meridyan".
 
 ## Change log
-- v7, 23 Dec 2026: payroll only is a verbal incentive, not a main offer; who has a free account; membership payments don't count as moving money, and payday advances come after launch. Source: Derek in "Sign-up flow – review David's flow chart".
+- v7, 23 Dec 2026: payroll only is a verbal incentive, not a main offer; who has a free account; membership payments don't count as moving money, and payday advances come after launch; Plus means full-time, full-stack employment and Essentials doesn't. Source: Derek in "Sign-up flow – review David's flow chart".
 - v6, 20 Dec 2026: artists can cover Plus for their whole band + crew from launch. Source: Derek in "Pricing – finalize tiers for David Borlo call".
 - v5, 19 Dec 2026: pricing from the 19 Dec call with David: one business package, Core and Pro memberships, no free tier, tax prep and payroll as promotions. Source: Derek in "Pricing – finalize tiers for David Borlo call".
 - v4, 16 Dec 2026: tiers carry no Service Fee, matching the Business Manager FAQ v1.2. Source: Derek in "Compare – ADP vs Meridyan for biz manager".
