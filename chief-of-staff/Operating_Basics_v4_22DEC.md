@@ -1,6 +1,6 @@
 # Chief of Staff: operating basics
 
-Settled as of 13 Dec 2026.
+Settled as of 22 Dec 2026.
 
 ## Where Derek stands
 - Full time at Meridyan as of 13 Dec 2026.
@@ -8,7 +8,7 @@ Settled as of 13 Dec 2026.
 
 ## The two goals
 1. Close Meridyan's angel round: $400K total, $150K received, $250K still to raise.
-2. 75 touring crew onboarded onto Meridyan payroll and the group health plan by February 2027.
+2. 100 touring crew onboarded onto Meridyan payroll and the group health plan by February 2027.
 
 Live numbers are kept in `G:\My Drive\Derek HQ\Operations\Goals.md`, which Derek updates.
 
@@ -40,6 +40,7 @@ Note: the governance docs still list all four acts; the roster above supersedes 
 - Venue deal memos list the day-of-show tier with 0 allotment. Assume a sell-out at the advance price and don't flag the empty tier.
 
 ## Change log
+- v4, 22 Dec 2026: crew goal is 100, not 75 (Derek, in "Evening recap"). Matches meridyan-crew/Pipeline_Rules_v3.
 - v3, 13 Dec 2026: angel round size settled.
 - v2, 13 Dec 2026: roster line updated for the new Steel Woods and Personal projects.
 - v1, 13 Dec 2026: created from the Chief of Staff handoff.

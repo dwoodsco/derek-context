@@ -11,10 +11,10 @@ Anything in a `drafts/` folder is not settled.
 | `shared/Working_Style_v3_16DEC.md` | How Claude works with Derek; Derek's email voice; sender-address rule; name spellings |
 | `shared/People_Directory_v3_13DEC.md` | Who's who, and which project owns each relationship |
 | `shared/Meridyan_Brand_v2_16DEC.md` | Meridyan brand for every Meridyan project: positioning lines, desks and colours, wordmark, type, layout (from Pitch Deck v3.50) |
-| `chief-of-staff/Operating_Basics_v3_13DEC.md` | Roster, the two goals, daily brief format, source hierarchy, governance doc IDs |
+| `chief-of-staff/Operating_Basics_v4_22DEC.md` | Roster, the two goals, daily brief format, source hierarchy, governance doc IDs |
 | `meridyan-angel/Round_Facts_v3_16DEC.md` | Round size, terms, how Derek pitches, settled investor facts |
 | `meridyan-angel/drafts/Open_Questions_v3_13DEC.md` | DRAFT: prospects in motion |
-| `meridyan-crew/Pipeline_Rules_v2_13DEC.md` | 75-crew goal, pipeline rules, camps |
+| `meridyan-crew/Pipeline_Rules_v3_15DEC.md` | 100-crew goal, pipeline rules, camps |
 | `meridyan-crew/drafts/Open_Items_v1_13DEC.md` | DRAFT: count, pricing, action list |
 | `meridyan-company/Company_Facts_v3_18DEC.md` | Founders, entities, timeline, reviewers, crew economics, comparables |
 | `meridyan-company/drafts/Open_Items_v2_13DEC.md` | DRAFT: crew model, emails, titles, Christina |
