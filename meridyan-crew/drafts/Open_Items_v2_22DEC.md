@@ -4,7 +4,7 @@ Not settled. Do not quote as fact.
 
 ## Count (conflicting sources)
 - 14 customers submitted (Oct); 15 names on the system (20 Nov); 50–62 usable names (7 Dec); ~15 converts needed for confidence.
-- **To settle:** one tracked list of signups and prospects against the 75 goal.
+- **To settle:** one tracked list of signups and prospects against the 100 goal.
 
 ## Pricing (tentative)
 - ~$549/yr full bundle; likely a free tier with payroll and benefits. Comparison point: $1,500–$3,000/yr. Derek prefers premium all-or-nothing.
@@ -33,4 +33,5 @@ Not settled. Do not quote as fact.
 - Camp pipeline sheet, survey link, current one-sheet: to be copied into `Derek HQ\Meridyan\`.
 
 ## Change log
+- v2, 22 Dec 2026: crew goal reference 75 to 100 (Derek, 22 Dec). The 75-name quote target is unchanged.
 - v1, 13 Dec 2026: created.

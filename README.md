@@ -11,11 +11,11 @@ Anything in a `drafts/` folder is not settled.
 | `shared/Working_Style_v3_16DEC.md` | How Claude works with Derek; Derek's email voice; sender-address rule; name spellings |
 | `shared/People_Directory_v3_13DEC.md` | Who's who, and which project owns each relationship |
 | `shared/Meridyan_Brand_v2_16DEC.md` | Meridyan brand for every Meridyan project: positioning lines, desks and colours, wordmark, type, layout (from Pitch Deck v3.50) |
-| `chief-of-staff/Operating_Basics_v3_13DEC.md` | Roster, the two goals, daily brief format, source hierarchy, governance doc IDs |
+| `chief-of-staff/Operating_Basics_v4_22DEC.md` | Roster, the two goals, daily brief format, source hierarchy, governance doc IDs |
 | `meridyan-angel/Round_Facts_v3_16DEC.md` | Round size, terms, how Derek pitches, settled investor facts |
 | `meridyan-angel/drafts/Open_Questions_v3_13DEC.md` | DRAFT: prospects in motion |
-| `meridyan-crew/Pipeline_Rules_v2_13DEC.md` | 75-crew goal, pipeline rules, camps |
-| `meridyan-crew/drafts/Open_Items_v1_13DEC.md` | DRAFT: count, pricing, action list |
+| `meridyan-crew/Pipeline_Rules_v3_15DEC.md` | 100-crew goal, pipeline rules, camps |
+| `meridyan-crew/drafts/Open_Items_v2_22DEC.md` | DRAFT: count, pricing, action list |
 | `meridyan-company/Company_Facts_v3_18DEC.md` | Founders, entities, timeline, reviewers, crew economics, comparables |
 | `meridyan-company/drafts/Open_Items_v2_13DEC.md` | DRAFT: crew model, emails, titles, Christina |
 | `meridyan-health/Health_Plan_Facts_v1_13DEC.md` | Health plan, carrier, Warp, UHC quote |
@@ -47,6 +47,7 @@ Anything in a `drafts/` folder is not settled.
 | `personal-food/drafts/Open_Questions_v1_19DEC.md` | DRAFT: allergies, likes, shopping, prep time |
 
 ## Change log
+- v10, 22 Dec 2026: crew goal is 100; Operating_Basics v4, Pipeline_Rules v3 and crew Open_Items v2 file names updated.
 - v9, 19 Dec 2026: added personal-food/ for the Personal · Family Food project.
 - v8, 16 Dec 2026: Working_Style v3, Round_Facts v3, Meridyan_Brand v2, Sales_Marketing_Facts v2 (Derek is a founder of Meridyan).
 - 16 Dec 2026: added meridyan-sales/ for the new Sales & Marketing project.
